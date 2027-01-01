@@ -1,28 +1,25 @@
-# car-showcase
+# معرض السيارات — car-showcase
 
-صفحة واحدة بالعربية (RTL) تعرض خمس سيارات فبطاقات، مبنية بـ HTML و CSS فقط، بلا أي مكتبة خارجية.
+موقع سيارات مستعملة بالعربية (RTL): لائحة فيها بحث وفلترة وترتيب، وصفحة تفاصيل لكل سيارة فيها معرض صور بثلاث زوايا وزر واتساب. HTML و CSS و JavaScript فقط، بلا أي مكتبة خارجية.
 
 **النسخة المباشرة:** https://84747777.github.io/car-showcase/
 
-![لقطة من الصفحة](preview-desktop.png)
+![لائحة السيارات](preview-desktop.jpg)
 
 ## المميزات
 
-- تصميم RTL كامل بالعربية.
-- `CSS Grid` مع `auto-fit` باش البطاقات تتأقلم مع عرض الشاشة.
-- responsive: عمود واحد فالتيليفون، وشبكة من 3 أعمدة فالشاشات الكبيرة.
-- صور فوتوغرافية حقيقية، كلها بنفس النسبة (3:2) وبنفس الارتفاع مع `object-fit: cover`.
-- تأثيرات hover، وألوان مختلفة لكل سيارة.
-- `prefers-reduced-motion` محترم.
+- **بيانات منفصلة:** كل السيارات ف`data/cars.json`، ماشي مكتوبة فـHTML.
+- **بحث وفلترة:** بحث بالكلمة (عربية أو لاتينية)، الماركة، المدينة، مدى الثمن، مدى السنة، وترتيب (الأحدث، الأرخص، الأغلى، أقل كيلومتراج).
+- **صفحة تفاصيل لكل سيارة:** معرض 3 صور يتقلب بالسوايب فالتيليفون (scroll-snap) وبنقاط تحت الصور، كل المواصفات، وصف قصير، وزر واتساب.
+- **زر واتساب** كيتولد من رقم واحد فـ`data/cars.json` (`site.whatsapp`)، والرسالة كتحمل اسم السيارة والثمن ورابط الصفحة.
+- **التصميم:** داكن، RTL، responsive من 360px حتى 1440px، بلا scroll أفقي.
+- **الأداء:** الصور مضغوطة (كل صورة أقل من 130 كيلوبايت، 800×533)، والبطاقات كتحمل الصور بـ`loading="lazy"`.
 
-## التشغيل
+## التشغيل محلياً
 
-ما كاين حتى إعداد. حل الملف مباشرة:
+لازم سيرفر محلي حيت الصفحة كتقرا `cars.json` بـ`fetch`:
 
 ```bash
-# من داخل المجلد
-xdg-open index.html      # لينكس
-# أو
 python3 -m http.server 8000
 # ومن بعد: http://localhost:8000
 ```
@@ -31,27 +28,90 @@ python3 -m http.server 8000
 
 | الملف | الدور |
 | --- | --- |
-| `index.html` | بنية الصفحة والبطاقات |
-| `style.css` | كل التنسيق والألوان والاستجابة |
-| `cars/*.jpg` | صور السيارات (محمّلة فالمستودع، بلا hotlink) |
-| `preview-desktop.png` | لقطة من الصفحة فالشاشة الكبيرة |
-| `preview-mobile.png` | لقطة من الصفحة فشاشة التيليفون |
+| `index.html` | صفحة اللائحة (البحث، الفلاتر، الشبكة) |
+| `car.html` | صفحة التفاصيل (`car.html?id=<id>`) |
+| `css/style.css` | كل التنسيق والألوان والاستجابة |
+| `js/app.js` | أدوات مشتركة: تحميل البيانات، تنسيق الثمن، بناء البطاقة، رابط واتساب |
+| `js/list.js` | البحث والفلترة والترتيب ومزامنة الفلاتر مع الرابط |
+| `js/car.js` | صفحة التفاصيل ومعرض الصور والسيارات القريبة |
+| `data/cars.json` | كل بيانات السيارات + إعدادات الموقع (رقم واتساب، الرابط) |
+| `cars/<slug>/1.jpg` `2.jpg` `3.jpg` | صور كل سيارة: من الأمام، من الخلف، الداخل |
+
+## رقم واتساب
+
+الرقم فمكان واحد: `data/cars.json` →
+
+```json
+"site": { "name": "معرض السيارات", "whatsapp": "+212600000000", "url": "https://84747777.github.io/car-showcase/" }
+```
+
+`+212600000000` **رقم تجريبي (placeholder)**، ماشي رقم حقيقي. بدلو برقمك (بصيغة دولية) وكيبان التغيير فكل الأزرار.
+
+## زيادة سيارة
+
+1. زيد مجلد `cars/<slug>/` فيه `1.jpg` و`2.jpg` و`3.jpg` (نسبة 3:2، 800×533).
+2. زيد كائن فـ`data/cars.json` بنفس الحقول:
+
+```json
+{
+  "id": "slug",
+  "brand": "الماركة", "brandKey": "brand latin",
+  "model": "الموديل", "modelKey": "model latin",
+  "year": 2020, "engine": "1.5", "power": 110,
+  "gearbox": "يدوي", "fuel": "بنزين",
+  "km": 90000, "city": "أكادير", "price": 120000,
+  "color": "أبيض", "doors": 5, "seats": 5,
+  "description": "وصف قصير",
+  "features": ["مكيف", "شاشة لمس"],
+  "images": [
+    {"src": "cars/slug/1.jpg", "view": "من الأمام", "credit": {"author": "...", "license": "CC BY-SA 4.0", "licenseUrl": "...", "page": "..."}},
+    {"src": "cars/slug/2.jpg", "view": "من الخلف", "credit": {...}},
+    {"src": "cars/slug/3.jpg", "view": "الداخل", "credit": {...}}
+  ]
+}
+```
+
+الفلترة والبحث كيتحدثو بوحدهم من `cars.json`. `brandKey` و`modelKey` كيخلّيو البحث كيخدم بالحروف اللاتينية حتى إلا كانت الواجهة بالعربية.
 
 ## مصادر الصور والرخص
 
-كل الصور من [Wikimedia Commons](https://commons.wikimedia.org/)، برخص حرة. الصور مقصوصة على نسبة 3:2 ومصغّرة لـ 800×533 ومضغوطة (كل صورة أقل من 120 كيلوبايت)، وهادشي تغيير على الأصل.
+كل الصور من [Wikimedia Commons](https://commons.wikimedia.org/)، برخص حرة (CC BY 4.0 وCC BY-SA 4.0). الصور مقصوصة على نسبة 3:2 ومصغّرة لـ800×533 ومضغوطة، وهادشي تغيير على الأصل. كل صورة محمّلة فالمستودع، بلا hotlink.
 
-| السيارة | الملف | المؤلف | الرخصة | صفحة الملف |
-| --- | --- | --- | --- | --- |
-| تويوتا كورولا (2019-2022) | `cars/corolla.jpg` | TTTNIS | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:2019-2022_Toyota_Corolla.jpg) |
-| داسيا داستر II (2021) | `cars/duster.jpg` | Alexander Migl | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Dacia_Duster_II_Facelift_IAA_2021_1X7A0132.jpg) |
-| هيونداي i10 (AC3, 2019) | `cars/i10.jpg` | Jakub CA | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Hyundai_i10_(AC3;_2019).jpg) |
-| رينو كليو V (2019) | `cars/clio.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_Front.jpg) |
-| فولكسفاغن غولف 8 | `cars/golf.jpg` | Martin Willows | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Golf_8.jpg) |
+| فولكسفاغن غولف 8 (2020) | من الأمام | `cars/golf-8/1.jpg` | Mathieu BROSSAIS | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_-_Life_1st_-_Avant.jpg) |
+| فولكسفاغن غولف 8 (2020) | من الخلف | `cars/golf-8/2.jpg` | Thomas doerfer | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:VW_Golf_VIII_Life_1.5_TSI_Heck.jpg) |
+| فولكسفاغن غولف 8 (2020) | الداخل | `cars/golf-8/3.jpg` | Mathieu BROSSAIS | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_-_Life_1st_-_Int%C3%A9rieur.jpg) |
+| رينو كليو 5 (2019) | من الأمام | `cars/clio-5/1.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCE_1.0_Front.jpg) |
+| رينو كليو 5 (2019) | من الخلف | `cars/clio-5/2.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCE_1.0_Rear.jpg) |
+| رينو كليو 5 (2019) | الداخل | `cars/clio-5/3.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCe_100_Interior.jpg) |
+| داسيا داستر 2 (2021) | من الأمام | `cars/duster-2/1.jpg` | (G)jabz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Dacia_Duster_Mk2_-_Front_View.jpg) |
+| داسيا داستر 2 (2021) | من الخلف | `cars/duster-2/2.jpg` | (G)jabz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Dacia_Duster_Mk2_-_Rear_View.jpg) |
+| داسيا داستر 2 (2021) | الداخل | `cars/duster-2/3.jpg` | (G)jabz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Dacia_Duster_Mk2_-_Interior_View.jpg) |
+| كيا بيكانتو (2018) | من الأمام | `cars/picanto/1.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Front.jpg) |
+| كيا بيكانتو (2018) | من الخلف | `cars/picanto/2.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Rear.jpg) |
+| كيا بيكانتو (2018) | الداخل | `cars/picanto/3.jpg` | Areaseven | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_GT-Line_S_-_Interior_1.jpg) |
+| سيتروين C3 (2019) | من الأمام | `cars/c3/1.jpg` | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_SHINE_(ABA-B6HN01)_front.jpg) |
+| سيتروين C3 (2019) | من الخلف | `cars/c3/2.jpg` | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_SHINE_(ABA-B6HN01)_rear.jpg) |
+| سيتروين C3 (2019) | الداخل | `cars/c3/3.jpg` | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_SHINE_(ABA-B6HN01)_interior.jpg) |
+| بيجو 208 (2020) | من الأمام | `cars/208/1.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Front.jpg) |
+| بيجو 208 (2020) | من الخلف | `cars/208/2.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Rear.jpg) |
+| بيجو 208 (2020) | الداخل | `cars/208/3.jpg` | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Interior.jpg) |
+| رينو ميغان 4 (2018) | من الأمام | `cars/megane-4/1.jpg` | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Renault_MEGANE_GT_Line_(ABA-BBH5F)_front.jpg) |
+| رينو ميغان 4 (2018) | من الخلف | `cars/megane-4/2.jpg` | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Renault_MEGANE_GT_Line_(ABA-BBH5F)_rear.jpg) |
+| رينو ميغان 4 (2018) | الداخل | `cars/megane-4/3.jpg` | Ryanbp08 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [صفحة الملف](https://commons.wikimedia.org/wiki/File:Interieur_Megane_IV_Intens.jpg) |
 
-ملاحظة على الموديلات: الصور هي أقرب موديل متوفر برخصة حرة، ماشي بالضرورة نفس سنة الصنع ونفس المحرك اللي مكتوبين فالبطاقة.
+### ملاحظات على الصور
 
-## التخصيص
+- الصور توضيحية للموديل، ماشي بالضرورة نفس السيارة المعروضة ولا نفس سنة الصنع ولا نفس التجهيز. هادشي مكتوب حتى فصفحة كل سيارة.
+- رينو ميغان 4: صورتَي الخارج من تجهيز GT Line، والصورة الداخلية من تجهيز Intens (نفس الموديل، تجهيز مختلف).
+- كل صورة عندها الإسناد ديالها تحت المعرض فصفحة التفاصيل.
 
-- الألوان كاينة ف`--bg`, `--accent` وغيرها ف` :root` فملف `style.css`.
-- زيادة سيارة: كوبي بطاقة `<article class="card">` وبدل الاسم والمواصفات، وحط الصورة ف`cars/`.
+## لقطات
+
+| الشاشة الكبيرة | التيليفون |
+| --- | --- |
+| ![لائحة السيارات](preview-desktop.jpg) | ![اللائحة فالتيليفون](preview-mobile.jpg) |
+| ![صفحة التفاصيل](preview-detail.jpg) | ![التفاصيل فالتيليفون](preview-detail-mobile.jpg) |
+
+## ملاحظة
+
+هاد الموقع نسخة تجريبية للعرض: البيانات (الأسعار، الكيلومتراج، المدن) تجريبية، وما كاين حتى بيع ولا وسيط.

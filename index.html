@@ -2,140 +2,108 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>معرض السيارات | نماذج مختارة</title>
-  <meta name="description" content="معرض بسيط لخمس سيارات مع المواصفات والسعر، صفحة واحدة بـ HTML و CSS." />
-  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>معرض السيارات | سيارات مستعملة بالمغرب</title>
+  <meta name="description" content="معرض سيارات مستعملة: ابحث، فلتر بالماركة والثمن والسنة والمدينة، وشوف المواصفات الكاملة وثمن كل سيارة بالدرهم." />
+  <meta name="theme-color" content="#0e1116" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e1116'/%3E%3Cpath d='M6 19h20l-2-6a3 3 0 0 0-2.8-2H10.8A3 3 0 0 0 8 13l-2 6zm2 0a3 3 0 1 0 6 0m4 0a3 3 0 1 0 6 0' fill='none' stroke='%23f0b429' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <a class="skip" href="#results">تجاوز إلى النتائج</a>
+
   <header class="site-header">
-    <div class="wrap">
-      <p class="eyebrow">معرض السيارات</p>
-      <h1>خمس سيارات، ومعلومات واضحة قبل ما تقرر</h1>
-      <p class="lead">
-        بطاقات مختصرة: السنة، المحرك، القوة، وناقل الحركة. كل بطاقة فيها السعر
-        بالدرهم المغربي، والتفاصيل كاملة فالأسفل.
-      </p>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">🚘</span>
+        <span>
+          <strong>معرض السيارات</strong>
+          <small>سيارات مستعملة، مواصفات واضحة وثمن معروف</small>
+        </span>
+      </a>
+      <p class="demo-note">نسخة تجريبية: البيانات والصور توضيحية</p>
     </div>
   </header>
 
   <main class="wrap">
-    <section class="grid" aria-label="بطاقات السيارات">
-      <article class="card">
-        <div class="card-media">
-          <span class="badge">هايبرد</span>
-          <img src="cars/corolla.jpg" alt="تويوتا كورولا 2022، صورة فوتوغرافية من الجانب الأمامي" width="800" height="533" />
-        </div>
-        <div class="card-body">
-          <h2>تويوتا كورولا</h2>
-          <p class="year">2022 · هايبرد</p>
-          <ul class="specs">
-            <li><span>المحرك</span><strong>1.8L</strong></li>
-            <li><span>القوة</span><strong>122 حصان</strong></li>
-            <li><span>ناقل الحركة</span><strong>أوتوماتيك</strong></li>
-          </ul>
-          <p class="price">245.000 درهم</p>
-          <a class="btn" href="#corolla">التفاصيل</a>
-          <p class="credit">صورة: TTTNIS · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener" target="_blank">CC0 1.0</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-media">
-          <span class="badge">عائلية</span>
-          <img src="cars/duster.jpg" alt="داسيا داستر 2021، صورة فوتوغرافية من الأمام" width="800" height="533" />
-        </div>
-        <div class="card-body">
-          <h2>داسيا داستر</h2>
-          <p class="year">2021 · بنزين</p>
-          <ul class="specs">
-            <li><span>المحرك</span><strong>1.6L</strong></li>
-            <li><span>القوة</span><strong>115 حصان</strong></li>
-            <li><span>ناقل الحركة</span><strong>يدوي</strong></li>
-          </ul>
-          <p class="price">189.000 درهم</p>
-          <a class="btn" href="#duster">التفاصيل</a>
-          <p class="credit">صورة: Alexander Migl · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-media">
-          <span class="badge">مدينة</span>
-          <img src="cars/i10.jpg" alt="هيونداي i10 2020، صورة فوتوغرافية من الأمام" width="800" height="533" />
-        </div>
-        <div class="card-body">
-          <h2>هيونداي i10</h2>
-          <p class="year">2020 · بنزين</p>
-          <ul class="specs">
-            <li><span>المحرك</span><strong>1.2L</strong></li>
-            <li><span>القوة</span><strong>87 حصان</strong></li>
-            <li><span>ناقل الحركة</span><strong>يدوي</strong></li>
-          </ul>
-          <p class="price">118.000 درهم</p>
-          <a class="btn" href="#i10">التفاصيل</a>
-          <p class="credit">صورة: Jakub CA · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-media">
-          <span class="badge">اقتصادية</span>
-          <img src="cars/clio.jpg" alt="رينو كليو 2019، صورة فوتوغرافية من الأمام" width="800" height="533" />
-        </div>
-        <div class="card-body">
-          <h2>رينو كليو</h2>
-          <p class="year">2019 · ديزل</p>
-          <ul class="specs">
-            <li><span>المحرك</span><strong>1.5 dCi</strong></li>
-            <li><span>القوة</span><strong>90 حصان</strong></li>
-            <li><span>ناقل الحركة</span><strong>يدوي</strong></li>
-          </ul>
-          <p class="price">129.000 درهم</p>
-          <a class="btn" href="#clio">التفاصيل</a>
-          <p class="credit">صورة: Vauxford · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a></p>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card-media">
-          <span class="badge">رياضية</span>
-          <img src="cars/golf.jpg" alt="فولكسفاغن غولف 8، صورة فوتوغرافية من الأمام" width="800" height="533" />
-        </div>
-        <div class="card-body">
-          <h2>فولكسفاغن غولف</h2>
-          <p class="year">2023 · بنزين</p>
-          <ul class="specs">
-            <li><span>المحرك</span><strong>1.4 TSI</strong></li>
-            <li><span>القوة</span><strong>150 حصان</strong></li>
-            <li><span>ناقل الحركة</span><strong>DSG</strong></li>
-          </ul>
-          <p class="price">315.000 درهم</p>
-          <a class="btn" href="#golf">التفاصيل</a>
-          <p class="credit">صورة: Martin Willows · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a></p>
-        </div>
-      </article>
-    </section>
-
-    <section class="notes" id="corolla">
-      <h2>ملاحظات سريعة</h2>
-      <ul>
-        <li id="duster">الأثمان هنا للعرض فقط، وكتختلف حسب السنة والمسافة المقطوعة.</li>
-        <li id="i10">السيارات الاقتصادية كتناسب الاستعمال اليومي داخل المدينة.</li>
-        <li id="clio">الديزل كيربح فالمسافات الطويلة، والصيانة خاصها تكون منتظمة.</li>
-        <li id="golf">قبل الشراء: فحص تقني، تاريخ الصيانة، ووضعية التمويل.</li>
-      </ul>
-    </section>
-
-    <section class="credits" id="credits">
-      <h2>مصادر الصور</h2>
-      <p>
-        كل الصور من Wikimedia Commons، برخص حرة، ومحمّلة فهاد المستودع (بلا hotlink).
-        التفاصيل الكاملة فـREADME.
+    <section class="hero">
+      <h1>قارن قبل ما تقرر</h1>
+      <p class="lead">
+        كل سيارة فيها المواصفات كاملة: السنة، المحرك، القوة، ناقل الحركة، الكيلومتراج،
+        المدينة والثمن بالدرهم. فلتر باللي مهم ليك، ودخل لصفحة السيارة باش تشوف التفاصيل.
       </p>
     </section>
+
+    <section class="filters" aria-label="البحث والفلترة">
+      <div class="filter-grid">
+        <div class="field field-search">
+          <label for="q">بحث</label>
+          <input id="q" type="search" placeholder="الماركة، الموديل، المدينة…" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="brand">الماركة</label>
+          <select id="brand"><option value="">كل الماركات</option></select>
+        </div>
+        <div class="field">
+          <label for="city">المدينة</label>
+          <select id="city"><option value="">كل المدن</option></select>
+        </div>
+        <div class="field">
+          <label for="priceMin">الثمن من (درهم)</label>
+          <input id="priceMin" type="number" inputmode="numeric" min="0" step="1000" placeholder="0" />
+        </div>
+        <div class="field">
+          <label for="priceMax">الثمن إلى (درهم)</label>
+          <input id="priceMax" type="number" inputmode="numeric" min="0" step="1000" placeholder="300000" />
+        </div>
+        <div class="field">
+          <label for="yearMin">السنة من</label>
+          <input id="yearMin" type="number" inputmode="numeric" min="1990" max="2030" placeholder="2015" />
+        </div>
+        <div class="field">
+          <label for="yearMax">السنة إلى</label>
+          <input id="yearMax" type="number" inputmode="numeric" min="1990" max="2030" placeholder="2030" />
+        </div>
+        <div class="field">
+          <label for="sort">الترتيب</label>
+          <select id="sort">
+            <option value="newest">الأحدث</option>
+            <option value="price-asc">الأرخص</option>
+            <option value="price-desc">الأغلى</option>
+            <option value="km-asc">أقل كيلومتراج</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-actions">
+        <button id="reset" class="btn btn-ghost" type="button">مسح الفلاتر</button>
+        <p id="count" class="count" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="results" class="grid" aria-label="نتائج البحث"></section>
+
+    <div id="empty" class="empty" hidden>
+      <p>ما لقيناش سيارة بهاد المواصفات.</p>
+      <button class="btn btn-ghost" type="button" data-reset>مسح الفلاتر</button>
+    </div>
+
+    <p id="load-error" class="empty" hidden>
+      ما قدرناش نقراو لائحة السيارات. عاود حمّل الصفحة، ولا حلّها من سيرفر محلي:
+      <code>python3 -m http.server</code>
+    </p>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>صفحة تجريبية بـ HTML و CSS فقط، بلا أي مكتبة خارجية. الصور: Wikimedia Commons (CC0 / CC BY / CC BY-SA).</p>
+      <p>
+        معرض السيارات · نسخة تجريبية للعرض فقط، بلا بيع ولا وسيط.
+        الصور من Wikimedia Commons برخص حرة، والإسناد فـ
+        <a href="https://github.com/84747777/car-showcase#مصادر-الصور-والرخص" rel="noopener">README</a>.
+      </p>
     </div>
   </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/list.js"></script>
 </body>
 </html>

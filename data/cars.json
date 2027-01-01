@@ -1,0 +1,419 @@
+{
+  "site": {
+    "name": "معرض السيارات",
+    "whatsapp": "+212600000000",
+    "url": "https://84747777.github.io/car-showcase/"
+  },
+  "cars": [
+    {
+      "id": "golf-8",
+      "brand": "فولكسفاغن",
+      "brandKey": "volkswagen golf",
+      "model": "غولف 8",
+      "modelKey": "golf 8",
+      "year": 2020,
+      "engine": "1.5 TSI",
+      "power": 150,
+      "gearbox": "أوتوماتيك",
+      "fuel": "بنزين",
+      "km": 78000,
+      "city": "الدار البيضاء",
+      "price": 235000,
+      "color": "رمادي",
+      "doors": 5,
+      "seats": 5,
+      "description": "غولف 8 بتجهيز Life: محرك 1.5 TSI مع ناقل حركة أوتوماتيك DSG. سيارة مريحة فالاستعمال اليومي، وقيادتها هادية فالطريق.",
+      "features": [
+        "مكيف أوتوماتيك",
+        "شاشة لمس",
+        "كاميرا خلفية",
+        "حساسات ركن",
+        "مثبت سرعة",
+        "عجلات ألمنيوم"
+      ],
+      "images": [
+        {
+          "src": "cars/golf-8/1.jpg",
+          "view": "من الأمام",
+          "credit": {
+            "author": "Mathieu BROSSAIS",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_-_Life_1st_-_Avant.jpg"
+          }
+        },
+        {
+          "src": "cars/golf-8/2.jpg",
+          "view": "من الخلف",
+          "credit": {
+            "author": "Thomas doerfer",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:VW_Golf_VIII_Life_1.5_TSI_Heck.jpg"
+          }
+        },
+        {
+          "src": "cars/golf-8/3.jpg",
+          "view": "الداخل",
+          "credit": {
+            "author": "Mathieu BROSSAIS",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_-_Life_1st_-_Int%C3%A9rieur.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "clio-5",
+      "brand": "رينو",
+      "brandKey": "renault clio",
+      "model": "كليو 5",
+      "modelKey": "clio 5",
+      "year": 2019,
+      "engine": "1.0 TCe",
+      "power": 100,
+      "gearbox": "يدوي",
+      "fuel": "بنزين",
+      "km": 96000,
+      "city": "أكادير",
+      "price": 138000,
+      "color": "فضي",
+      "doors": 5,
+      "seats": 5,
+      "description": "كليو 5 بتجهيز Iconic، محرك 1.0 تيربو ب100 حصان. صغيرة، اقتصادية فالمدينة، وسهلة فالركن.",
+      "features": [
+        "مكيف",
+        "شاشة لمس",
+        "بلوتوث",
+        "حساسات خلفية",
+        "عجلات ألمنيوم",
+        "مقود متعدد الوظائف"
+      ],
+      "images": [
+        {
+          "src": "cars/clio-5/1.jpg",
+          "view": "من الأمام",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCE_1.0_Front.jpg"
+          }
+        },
+        {
+          "src": "cars/clio-5/2.jpg",
+          "view": "من الخلف",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCE_1.0_Rear.jpg"
+          }
+        },
+        {
+          "src": "cars/clio-5/3.jpg",
+          "view": "الداخل",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2019_Renault_Clio_Iconic_TCe_100_Interior.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "duster-2",
+      "brand": "داسيا",
+      "brandKey": "dacia duster",
+      "model": "داستر 2",
+      "modelKey": "duster 2",
+      "year": 2021,
+      "engine": "1.5 Blue dCi",
+      "power": 115,
+      "gearbox": "يدوي",
+      "fuel": "ديزل",
+      "km": 84000,
+      "city": "إنزكان",
+      "price": 189000,
+      "color": "برتقالي",
+      "doors": 5,
+      "seats": 5,
+      "description": "داستر الجيل الثاني بمحرك ديزل 1.5 Blue dCi. علو مرتفع على الأرض، مناسبة للطرق الوعرة والاستعمال العائلي.",
+      "features": [
+        "مكيف",
+        "كاميرا خلفية",
+        "حساسات ركن",
+        "سقف حمالات",
+        "بلوتوث",
+        "عجلات ألمنيوم"
+      ],
+      "images": [
+        {
+          "src": "cars/duster-2/1.jpg",
+          "view": "من الأمام",
+          "credit": {
+            "author": "(G)jabz",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_Mk2_-_Front_View.jpg"
+          }
+        },
+        {
+          "src": "cars/duster-2/2.jpg",
+          "view": "من الخلف",
+          "credit": {
+            "author": "(G)jabz",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_Mk2_-_Rear_View.jpg"
+          }
+        },
+        {
+          "src": "cars/duster-2/3.jpg",
+          "view": "الداخل",
+          "credit": {
+            "author": "(G)jabz",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_Mk2_-_Interior_View.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "picanto",
+      "brand": "كيا",
+      "brandKey": "kia picanto",
+      "model": "بيكانتو",
+      "modelKey": "picanto",
+      "year": 2018,
+      "engine": "1.25",
+      "power": 84,
+      "gearbox": "أوتوماتيك",
+      "fuel": "بنزين",
+      "km": 92000,
+      "city": "مراكش",
+      "price": 95000,
+      "color": "رمادي",
+      "doors": 5,
+      "seats": 4,
+      "description": "بيكانتو بتجهيز GT-Line S ومحرك 1.25 أوتوماتيك. سيارة مدينة صغيرة، ثمنها معقول ومصروفها قليل.",
+      "features": [
+        "مكيف",
+        "بلوتوث",
+        "كاميرا خلفية",
+        "عجلات ألمنيوم",
+        "مقود متعدد الوظائف"
+      ],
+      "images": [
+        {
+          "src": "cars/picanto/1.jpg",
+          "view": "من الأمام",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Front.jpg"
+          }
+        },
+        {
+          "src": "cars/picanto/2.jpg",
+          "view": "من الخلف",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Rear.jpg"
+          }
+        },
+        {
+          "src": "cars/picanto/3.jpg",
+          "view": "الداخل",
+          "credit": {
+            "author": "Areaseven",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_GT-Line_S_-_Interior_1.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "brand": "سيتروين",
+      "brandKey": "citroen c3",
+      "model": "C3",
+      "modelKey": "c3",
+      "year": 2019,
+      "engine": "1.2 PureTech",
+      "power": 82,
+      "gearbox": "يدوي",
+      "fuel": "بنزين",
+      "km": 73000,
+      "city": "الرباط",
+      "price": 118000,
+      "color": "برتقالي",
+      "doors": 5,
+      "seats": 5,
+      "description": "سيتروين C3 الجيل الثالث بتجهيز Shine. تعليق مريح، تصميم مختلف، ومناسبة للاستعمال اليومي.",
+      "features": [
+        "مكيف أوتوماتيك",
+        "شاشة لمس",
+        "كاميرا خلفية",
+        "حساسات ركن",
+        "بلوتوث"
+      ],
+      "images": [
+        {
+          "src": "cars/c3/1.jpg",
+          "view": "من الأمام",
+          "credit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_SHINE_(ABA-B6HN01)_front.jpg"
+          }
+        },
+        {
+          "src": "cars/c3/2.jpg",
+          "view": "من الخلف",
+          "credit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_SHINE_(ABA-B6HN01)_rear.jpg"
+          }
+        },
+        {
+          "src": "cars/c3/3.jpg",
+          "view": "الداخل",
+          "credit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_SHINE_(ABA-B6HN01)_interior.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "208",
+      "brand": "بيجو",
+      "brandKey": "peugeot 208",
+      "model": "208",
+      "modelKey": "208",
+      "year": 2020,
+      "engine": "1.2 PureTech",
+      "power": 100,
+      "gearbox": "أوتوماتيك",
+      "fuel": "بنزين",
+      "km": 61000,
+      "city": "الدار البيضاء",
+      "price": 145000,
+      "color": "فضي",
+      "doors": 5,
+      "seats": 5,
+      "description": "بيجو 208 الجيل الثاني بتجهيز GT Line: محرك 1.2 PureTech 100 حصان وأوتوماتيك. داخلية i-Cockpit وشكل رياضي.",
+      "features": [
+        "مكيف أوتوماتيك",
+        "شاشة لمس",
+        "كاميرا خلفية",
+        "حساسات ركن",
+        "مثبت سرعة",
+        "عجلات ألمنيوم"
+      ],
+      "images": [
+        {
+          "src": "cars/208/1.jpg",
+          "view": "من الأمام",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Front.jpg"
+          }
+        },
+        {
+          "src": "cars/208/2.jpg",
+          "view": "من الخلف",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Rear.jpg"
+          }
+        },
+        {
+          "src": "cars/208/3.jpg",
+          "view": "الداخل",
+          "credit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:2019_Peugeot_208_GT_Line_PureTech_Automatic_1.2_Interior.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "megane-4",
+      "brand": "رينو",
+      "brandKey": "renault megane",
+      "model": "ميغان 4",
+      "modelKey": "megane 4",
+      "year": 2018,
+      "engine": "1.5 dCi",
+      "power": 110,
+      "gearbox": "يدوي",
+      "fuel": "ديزل",
+      "km": 132000,
+      "city": "طنجة",
+      "price": 129000,
+      "color": "أزرق",
+      "doors": 5,
+      "seats": 5,
+      "description": "ميغان 4 بتجهيز GT Line ومحرك ديزل 1.5 dCi. سيارة عائلية واسعة، ومصروف الديزل فيها معقول.",
+      "features": [
+        "مكيف أوتوماتيك",
+        "شاشة لمس",
+        "حساسات ركن",
+        "مثبت سرعة",
+        "عجلات ألمنيوم"
+      ],
+      "images": [
+        {
+          "src": "cars/megane-4/1.jpg",
+          "view": "من الأمام",
+          "credit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Renault_MEGANE_GT_Line_(ABA-BBH5F)_front.jpg"
+          }
+        },
+        {
+          "src": "cars/megane-4/2.jpg",
+          "view": "من الخلف",
+          "credit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Renault_MEGANE_GT_Line_(ABA-BBH5F)_rear.jpg"
+          }
+        },
+        {
+          "src": "cars/megane-4/3.jpg",
+          "view": "الداخل",
+          "credit": {
+            "author": "Ryanbp08",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Interieur_Megane_IV_Intens.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}
