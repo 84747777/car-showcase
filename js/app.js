@@ -44,6 +44,9 @@
     App._promise = fetch(App.DATA_URL, { cache: "no-cache" }).then(function (res) {
       if (!res.ok) throw new Error("HTTP " + res.status);
       return res.json();
+    }).then(function (data) {
+      App.site = (data && data.site) || {};
+      return data;
     });
     return App._promise;
   };
@@ -236,6 +239,9 @@
   };
 
   /* ===== البطاقة ===== */
+  var WA =
+    '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2.5a9.4 9.4 0 0 0-8 14.3L2.5 21.5l4.83-1.5a9.4 9.4 0 1 0 4.71-17.5zm0 1.7a7.7 7.7 0 0 1 0 15.4 7.6 7.6 0 0 1-3.9-1.07l-.34-.2-2.87.89.9-2.8-.2-.34a7.7 7.7 0 0 1 6.4-11.88zm-3.2 3.6c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.23.9 2.42 1.02 2.59.13.17 1.74 2.78 4.28 3.79 2.1.83 2.53.67 2.99.63.46-.05 1.48-.6 1.69-1.19.2-.58.2-1.08.14-1.19-.06-.1-.23-.16-.48-.29-.25-.12-1.48-.73-1.71-.81-.23-.09-.4-.13-.56.12-.17.25-.65.82-.8.99-.14.16-.29.18-.54.06-.25-.13-1.06-.4-2.02-1.25-.75-.67-1.25-1.49-1.4-1.74-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.44-.06-.12-.55-1.35-.76-1.84-.2-.48-.4-.42-.55-.42h-.4z"/></svg>';
+
   var HEART =
     '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.7 4.9 13.6a4.9 4.9 0 0 1 0-6.9 4.9 4.9 0 0 1 6.9 0l.2.2.2-.2a4.9 4.9 0 0 1 6.9 0 4.9 4.9 0 0 1 0 6.9z"/></svg>';
 
@@ -268,6 +274,12 @@
       '<p class="price">' + App.price(car.price) + "</p>" +
       '<div class="card-actions">' +
       '<a class="btn" href="' + url + '">التفاصيل</a>' +
+      (App.site && App.site.whatsapp
+        ? '<a class="btn btn-wa btn-icon" href="' +
+          App.escape(App.whatsappLink(App.site.whatsapp, car, App.site.url)) +
+          '" target="_blank" rel="noopener" aria-label="' +
+          App.escape("تواصل على واتساب بخصوص " + name) + '" title="واتساب">' + WA + "</a>"
+        : "") +
       '<button class="btn btn-ghost cmp-btn" type="button" data-cmp="' + App.escape(car.id) +
       '" aria-pressed="' + (cmp ? "true" : "false") + '" aria-label="' +
       App.escape((cmp ? "حيّد من المقارنة: " : "زيد للمقارنة: ") + name) + '">' +

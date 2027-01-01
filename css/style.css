@@ -753,6 +753,25 @@ a:hover {
   margin-top: 0;
 }
 
+/* زر واتساب مصغّر فالبطاقة */
+.btn-icon {
+  flex: 0 0 auto;
+  width: 42px;
+  padding-inline: 0;
+}
+
+.btn-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.card-actions .btn-wa.btn-icon {
+  background: #25d366;
+  color: #08240f;
+  border-color: transparent;
+}
+
 /* التنبيهات القصيرة */
 .toast {
   position: fixed;
