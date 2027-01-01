@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>معرض السيارات | نماذج مختارة</title>
+  <meta name="description" content="معرض بسيط لخمس سيارات مع المواصفات والسعر، صفحة واحدة بـ HTML و CSS." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">معرض السيارات</p>
+      <h1>خمس سيارات، ومعلومات واضحة قبل ما تقرر</h1>
+      <p class="lead">
+        بطاقات مختصرة: السنة، المحرك، القوة، وناقل الحركة. كل بطاقة فيها السعر
+        بالدرهم المغربي، والتفاصيل كاملة فالأسفل.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid" aria-label="بطاقات السيارات">
+
+      <article class="card">
+        <div class="card-media media-red">
+          <span class="badge">هايبرد</span>
+          <svg viewBox="0 0 200 80" role="img" aria-label="رسم تخطيطي لسيارة">
+            <path d="M12 58c0-6 4-10 10-10h4l14-16c3-4 7-6 12-6h52c5 0 9 2 12 6l14 16h6c6 0 10 4 10 10v6c0 3-2 5-5 5h-9a14 14 0 0 0-28 0H62a14 14 0 0 0-28 0h-9c-3 0-5-2-5-5z" />
+            <circle cx="48" cy="65" r="9" /><circle cx="146" cy="65" r="9" />
+          </svg>
+        </div>
+        <div class="card-body">
+          <h2>تويوتا كورولا</h2>
+          <p class="year">2022 · هايبرد</p>
+          <ul class="specs">
+            <li><span>المحرك</span><strong>1.8L</strong></li>
+            <li><span>القوة</span><strong>122 حصان</strong></li>
+            <li><span>ناقل الحركة</span><strong>أوتوماتيك</strong></li>
+          </ul>
+          <p class="price">245.000 درهم</p>
+          <a class="btn" href="#corolla">التفاصيل</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media media-sand">
+          <span class="badge">عائلية</span>
+          <svg viewBox="0 0 200 80" role="img" aria-label="رسم تخطيطي لسيارة">
+            <path d="M12 58c0-6 4-10 10-10h4l14-16c3-4 7-6 12-6h52c5 0 9 2 12 6l14 16h6c6 0 10 4 10 10v6c0 3-2 5-5 5h-9a14 14 0 0 0-28 0H62a14 14 0 0 0-28 0h-9c-3 0-5-2-5-5z" />
+            <circle cx="48" cy="65" r="9" /><circle cx="146" cy="65" r="9" />
+          </svg>
+        </div>
+        <div class="card-body">
+          <h2>داسيا داستر</h2>
+          <p class="year">2021 · بنزين</p>
+          <ul class="specs">
+            <li><span>المحرك</span><strong>1.6L</strong></li>
+            <li><span>القوة</span><strong>115 حصان</strong></li>
+            <li><span>ناقل الحركة</span><strong>يدوي</strong></li>
+          </ul>
+          <p class="price">189.000 درهم</p>
+          <a class="btn" href="#duster">التفاصيل</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media media-blue">
+          <span class="badge">مدينة</span>
+          <svg viewBox="0 0 200 80" role="img" aria-label="رسم تخطيطي لسيارة">
+            <path d="M12 58c0-6 4-10 10-10h4l14-16c3-4 7-6 12-6h52c5 0 9 2 12 6l14 16h6c6 0 10 4 10 10v6c0 3-2 5-5 5h-9a14 14 0 0 0-28 0H62a14 14 0 0 0-28 0h-9c-3 0-5-2-5-5z" />
+            <circle cx="48" cy="65" r="9" /><circle cx="146" cy="65" r="9" />
+          </svg>
+        </div>
+        <div class="card-body">
+          <h2>هيونداي i10</h2>
+          <p class="year">2020 · بنزين</p>
+          <ul class="specs">
+            <li><span>المحرك</span><strong>1.2L</strong></li>
+            <li><span>القوة</span><strong>87 حصان</strong></li>
+            <li><span>ناقل الحركة</span><strong>يدوي</strong></li>
+          </ul>
+          <p class="price">118.000 درهم</p>
+          <a class="btn" href="#i10">التفاصيل</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media media-green">
+          <span class="badge">اقتصادية</span>
+          <svg viewBox="0 0 200 80" role="img" aria-label="رسم تخطيطي لسيارة">
+            <path d="M12 58c0-6 4-10 10-10h4l14-16c3-4 7-6 12-6h52c5 0 9 2 12 6l14 16h6c6 0 10 4 10 10v6c0 3-2 5-5 5h-9a14 14 0 0 0-28 0H62a14 14 0 0 0-28 0h-9c-3 0-5-2-5-5z" />
+            <circle cx="48" cy="65" r="9" /><circle cx="146" cy="65" r="9" />
+          </svg>
+        </div>
+        <div class="card-body">
+          <h2>رينو كليو</h2>
+          <p class="year">2019 · ديزل</p>
+          <ul class="specs">
+            <li><span>المحرك</span><strong>1.5 dCi</strong></li>
+            <li><span>القوة</span><strong>90 حصان</strong></li>
+            <li><span>ناقل الحركة</span><strong>يدوي</strong></li>
+          </ul>
+          <p class="price">129.000 درهم</p>
+          <a class="btn" href="#clio">التفاصيل</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media media-graphite">
+          <span class="badge">رياضية</span>
+          <svg viewBox="0 0 200 80" role="img" aria-label="رسم تخطيطي لسيارة">
+            <path d="M12 58c0-6 4-10 10-10h4l14-16c3-4 7-6 12-6h52c5 0 9 2 12 6l14 16h6c6 0 10 4 10 10v6c0 3-2 5-5 5h-9a14 14 0 0 0-28 0H62a14 14 0 0 0-28 0h-9c-3 0-5-2-5-5z" />
+            <circle cx="48" cy="65" r="9" /><circle cx="146" cy="65" r="9" />
+          </svg>
+        </div>
+        <div class="card-body">
+          <h2>فولكسفاغن غولف</h2>
+          <p class="year">2023 · بنزين</p>
+          <ul class="specs">
+            <li><span>المحرك</span><strong>1.4 TSI</strong></li>
+            <li><span>القوة</span><strong>150 حصان</strong></li>
+            <li><span>ناقل الحركة</span><strong>DSG</strong></li>
+          </ul>
+          <p class="price">315.000 درهم</p>
+          <a class="btn" href="#golf">التفاصيل</a>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="notes" id="corolla">
+      <h2>ملاحظات سريعة</h2>
+      <ul>
+        <li id="duster">الأثمان هنا للعرض فقط، وكتختلف حسب السنة والمسافة المقطوعة.</li>
+        <li id="i10">السيارات الاقتصادية كتناسب الاستعمال اليومي داخل المدينة.</li>
+        <li id="clio">الديزل كيربح فالمسافات الطويلة، والصيانة خاصها تكون منتظمة.</li>
+        <li id="golf">قبل الشراء: فحص تقني، تاريخ الصيانة، ووضعية التمويل.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>صفحة تجريبية بـ HTML و CSS فقط، بلا أي مكتبة خارجية.</p>
+    </div>
+  </footer>
+</body>
+</html>
