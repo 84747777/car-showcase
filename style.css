@@ -18,6 +18,12 @@ html {
   scroll-behavior: smooth;
 }
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   background:
@@ -29,8 +35,11 @@ body {
 }
 
 .wrap {
-  width: min(1120px, 100% - 2.5rem);
+  width: 100%;
+  max-width: 1120px;
   margin-inline: auto;
+  padding-inline: 1.25rem;
+  box-sizing: border-box;
 }
 
 /* ===== الرأس ===== */
@@ -55,6 +64,7 @@ body {
 
 .lead {
   max-width: 60ch;
+  overflow-wrap: anywhere;
   margin: 1rem 0 0;
   color: var(--muted);
 }
@@ -62,6 +72,7 @@ body {
 /* ===== الشبكة ===== */
 .grid {
   display: grid;
+  min-width: 0;
   grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
   gap: 1.5rem;
   padding: 3rem 0 1rem;
@@ -71,6 +82,7 @@ body {
 .card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   background: var(--surface);
   border: 1px solid rgba(255, 255, 255, 0.07);
   border-radius: var(--radius);
@@ -124,6 +136,7 @@ body {
 .card-body {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   gap: 0.75rem;
   padding: 1.35rem;
 }
@@ -187,6 +200,9 @@ body {
 }
 
 .credit {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   margin: 0.35rem 0 0;
   font-size: 0.72rem;
   color: var(--muted);
@@ -234,6 +250,11 @@ body {
   margin: 0;
   padding-inline-start: 1.2rem;
   color: var(--muted);
+}
+
+.site-footer p {
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .site-footer {
