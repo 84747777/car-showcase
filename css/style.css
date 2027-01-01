@@ -639,3 +639,394 @@ a:hover {
     transform: none;
   }
 }
+
+/* ===== v3: التنقل، المفضلة، المقارنة، الحالات ===== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+  order: 3;
+}
+
+.site-nav a {
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.site-nav a:hover {
+  color: var(--text);
+  background: var(--surface-2);
+  text-decoration: none;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+  border-color: var(--line);
+  background: var(--surface);
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+#favOnly[aria-pressed="true"],
+.cmp-btn[aria-pressed="true"] {
+  background: rgba(240, 180, 41, 0.14);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* القلب */
+.card-media-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.fav-btn {
+  position: absolute;
+  inset-block-start: 0.5rem;
+  inset-inline-start: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: rgba(14, 17, 22, 0.82);
+  color: #ff8fa3;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.fav-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linejoin: round;
+}
+
+.fav-btn:hover {
+  transform: scale(1.07);
+  background: rgba(14, 17, 22, 0.95);
+}
+
+.fav-btn[aria-pressed="true"] {
+  color: #ff4d6d;
+  border-color: #ff4d6d;
+}
+
+.fav-btn[aria-pressed="true"] svg {
+  fill: #ff4d6d;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.card-actions .btn {
+  flex: 1 1 auto;
+  margin-top: 0;
+}
+
+/* التنبيهات القصيرة */
+.toast {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-end: calc(1rem + var(--compare-offset, 0px));
+  margin-inline: auto;
+  width: max-content;
+  max-width: min(92vw, 460px);
+  background: var(--surface-2);
+  border: 1px solid var(--accent);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.88rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 40;
+}
+
+.toast.is-on {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body.has-compare {
+  --compare-offset: 68px;
+  padding-block-end: 72px;
+}
+
+/* شريط المقارنة */
+.compare-bar {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-end: 0;
+  background: rgba(22, 27, 35, 0.97);
+  border-top: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+  z-index: 30;
+}
+
+.compare-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-block: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.compare-text {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.compare-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.compare-actions .btn {
+  padding-block: 0.45rem;
+  font-size: 0.86rem;
+}
+
+/* حالات التحميل */
+.skeleton {
+  pointer-events: none;
+}
+
+.skeleton .card-media,
+.sk-line {
+  background: linear-gradient(90deg, var(--surface-2) 25%, #232b36 50%, var(--surface-2) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.3s linear infinite;
+  border-radius: 8px;
+}
+
+.sk-line {
+  height: 0.8rem;
+  margin: 0.15rem 0;
+}
+
+.sk-title {
+  height: 1.05rem;
+  width: 70%;
+}
+
+.sk-short {
+  width: 45%;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton .card-media,
+  .sk-line {
+    animation: none;
+  }
+}
+
+/* جدول المقارنة */
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  margin-block: 0.5rem 1rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cmp-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px;
+}
+
+.cmp-table caption {
+  text-align: start;
+}
+
+.cmp-table thead th,
+.cmp-table thead td {
+  padding: 0.85rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  text-align: start;
+}
+
+.cmp-table tbody th,
+.cmp-table tbody td {
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+.cmp-table tbody tr:last-child th,
+.cmp-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.cmp-label {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  width: 28%;
+  background: var(--surface);
+}
+
+.cmp-thumb {
+  display: block;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  aspect-ratio: 3 / 2;
+  margin-bottom: 0.55rem;
+}
+
+.cmp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cmp-name {
+  display: block;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.15rem;
+}
+
+.cmp-name:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.cmp-city {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.cmp-remove {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+}
+
+.cmp-cell.is-diff {
+  background: rgba(240, 180, 41, 0.09);
+  font-weight: 700;
+}
+
+.tag-best {
+  display: inline-block;
+  margin-inline-start: 0.4rem;
+  background: var(--green);
+  color: #06251a;
+  border-radius: 999px;
+  padding: 0 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.cmp-hint {
+  margin: 0 0 1.5rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+@media (max-width: 620px) {
+  .site-nav {
+    order: 0;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .cmp-table {
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .cmp-label {
+    width: 32%;
+  }
+
+  .cmp-cell {
+    overflow-wrap: anywhere;
+  }
+
+  .cmp-table tbody th,
+  .cmp-table tbody td,
+  .cmp-table thead th {
+    padding: 0.5rem 0.6rem;
+    font-size: 0.86rem;
+  }
+
+  .compare-inner {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding-block: 0.45rem;
+  }
+
+  .compare-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 0.78rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .compare-actions {
+    flex: 0 0 auto;
+  }
+
+  .compare-actions .btn {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.8rem;
+  }
+}

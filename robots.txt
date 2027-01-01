@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /favorites.html
+Disallow: /compare.html
+
+Sitemap: https://84747777.github.io/car-showcase/sitemap.xml

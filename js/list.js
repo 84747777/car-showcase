@@ -1,9 +1,10 @@
-/* صفحة اللائحة: بحث + فلترة + ترتيب. */
+/* صفحة اللائحة: بحث + فلترة + ترتيب + مفضلة + مقارنة. */
 (function () {
   var App = window.App;
   var els = {};
   var cars = [];
   var site = {};
+  var favOnly = false;
 
   function byId(id) {
     return document.getElementById(id);
@@ -23,11 +24,13 @@
       priceMax: num(els.priceMax.value),
       yearMin: num(els.yearMin.value),
       yearMax: num(els.yearMax.value),
-      sort: els.sort.value
+      sort: els.sort.value,
+      favOnly: favOnly
     };
   }
 
   function matches(car, f) {
+    if (f.favOnly && !App.isFavorite(car.id)) return false;
     if (f.brand && car.brand !== f.brand) return false;
     if (f.city && car.city !== f.city) return false;
     if (f.priceMin !== null && car.price < f.priceMin) return false;
@@ -70,17 +73,39 @@
     if (f.yearMin !== null) params.set("ymin", f.yearMin);
     if (f.yearMax !== null) params.set("ymax", f.yearMax);
     if (f.sort !== "newest") params.set("sort", f.sort);
+    if (f.favOnly) params.set("fav", "1");
     var query = params.toString();
     history.replaceState(null, "", query ? "?" + query : location.pathname);
+  }
+
+  function renderEmpty(list, f) {
+    var hasFilters = !!(f.q || f.brand || f.city || f.priceMin !== null || f.priceMax !== null || f.yearMin !== null || f.yearMax !== null || f.favOnly);
+    els.empty.hidden = list.length !== 0;
+    if (list.length) return;
+    if (f.favOnly && !App.favorites().length) {
+      els.emptyMsg.textContent = "ما عندك حتى سيارة فالمفضلة. دوس على القلب فالبطاقة باش تحفظها هنا.";
+      els.emptyAction.textContent = "شوف كل السيارات";
+    } else if (f.favOnly) {
+      els.emptyMsg.textContent = "المفضلة اللي عندك ما كايناش مع هاد الفلاتر.";
+      els.emptyAction.textContent = "مسح الفلاتر";
+    } else if (hasFilters) {
+      els.emptyMsg.textContent = "ما لقيناش سيارة بهاد المواصفات. جرّب توسّع البحث ولا مسح الفلاتر.";
+      els.emptyAction.textContent = "مسح الفلاتر";
+    } else {
+      els.emptyMsg.textContent = "ما كايناش سيارات فالمعرض دابا.";
+      els.emptyAction.textContent = "عاود حمّل الصفحة";
+    }
   }
 
   function render() {
     var f = readFilters();
     var list = sortCars(cars.filter(function (car) { return matches(car, f); }), f.sort);
     els.results.innerHTML = list.map(App.card).join("");
-    els.count.textContent = App.count(list.length);
-    els.empty.hidden = list.length !== 0;
+    els.results.removeAttribute("aria-busy");
+    els.count.textContent = App.count(list.length) + (f.favOnly ? " فالمفضلة" : "");
+    renderEmpty(list, f);
     syncUrl(f);
+    App.syncCardStates(els.results);
   }
 
   function reset() {
@@ -92,7 +117,14 @@
     els.yearMin.value = "";
     els.yearMax.value = "";
     els.sort.value = "newest";
+    setFavOnly(false);
     render();
+  }
+
+  function setFavOnly(on) {
+    favOnly = !!on;
+    els.favOnly.setAttribute("aria-pressed", favOnly ? "true" : "false");
+    els.favOnly.classList.toggle("is-on", favOnly);
   }
 
   function fillSelects() {
@@ -122,6 +154,7 @@
     if (params.get("ymin")) els.yearMin.value = params.get("ymin");
     if (params.get("ymax")) els.yearMax.value = params.get("ymax");
     if (params.get("sort")) els.sort.value = params.get("sort");
+    if (params.get("fav") === "1") setFavOnly(true);
   }
 
   function bind() {
@@ -130,21 +163,35 @@
       els[key].addEventListener("change", render);
     });
     els.reset.addEventListener("click", reset);
-    document.querySelectorAll("[data-reset]").forEach(function (btn) {
+    els.favOnly.addEventListener("click", function () {
+      setFavOnly(!favOnly);
+      render();
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-reset]"), function (btn) {
       btn.addEventListener("click", reset);
+    });
+    document.addEventListener("app:change", function () {
+      App.syncCardStates(els.results);
+      if (favOnly) render();
     });
   }
 
   function init() {
-    ["q", "brand", "city", "priceMin", "priceMax", "yearMin", "yearMax", "sort", "reset", "count", "results", "empty"].forEach(function (key) {
+    ["q", "brand", "city", "priceMin", "priceMax", "yearMin", "yearMax", "sort", "reset", "count",
+      "results", "empty", "emptyMsg", "emptyAction", "favOnly"].forEach(function (key) {
       els[key] = byId(key);
     });
+
+    els.results.innerHTML = App.skeleton(6);
+    els.results.setAttribute("aria-busy", "true");
+    App.bindCardButtons();
+    App.mountCompareBar();
 
     App.load()
       .then(function (data) {
         cars = data.cars || [];
         site = data.site || {};
-        document.title = (site.name || "معرض السيارات") + " | " + App.count(cars.length) + " للبيع";
+        document.title = (site.name || App.SITE_NAME) + " | " + App.count(cars.length) + " للبيع بالمغرب";
         fillSelects();
         applyUrlFilters();
         bind();
@@ -152,6 +199,8 @@
       })
       .catch(function (err) {
         console.error(err);
+        els.results.innerHTML = "";
+        els.results.removeAttribute("aria-busy");
         byId("load-error").hidden = false;
         els.count.textContent = "";
       });

@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>معرض السيارات | سيارات مستعملة بالمغرب</title>
   <meta name="description" content="معرض سيارات مستعملة: ابحث، فلتر بالماركة والثمن والسنة والمدينة، وشوف المواصفات الكاملة وثمن كل سيارة بالدرهم." />
+  <link rel="canonical" href="https://84747777.github.io/car-showcase/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="معرض السيارات" />
+  <meta property="og:locale" content="ar_MA" />
+  <meta property="og:title" content="معرض السيارات | سيارات مستعملة بالمغرب" />
+  <meta property="og:description" content="ابحث وفلتر بالماركة والثمن والسنة والمدينة، قارن جوج سيارات، وشوف المواصفات كاملة والثمن بالدرهم." />
+  <meta property="og:url" content="https://84747777.github.io/car-showcase/" />
+  <meta property="og:image" content="https://84747777.github.io/car-showcase/cars/golf-8/1.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="معرض السيارات | سيارات مستعملة بالمغرب" />
+  <meta name="twitter:description" content="ابحث وفلتر، قارن جوج سيارات، وشوف المواصفات كاملة والثمن بالدرهم." />
+  <meta name="twitter:image" content="https://84747777.github.io/car-showcase/cars/golf-8/1.jpg" />
   <meta name="theme-color" content="#0e1116" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e1116'/%3E%3Cpath d='M6 19h20l-2-6a3 3 0 0 0-2.8-2H10.8A3 3 0 0 0 8 13l-2 6zm2 0a3 3 0 1 0 6 0m4 0a3 3 0 1 0 6 0' fill='none' stroke='%23f0b429' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="css/style.css" />
@@ -21,6 +33,11 @@
           <small>سيارات مستعملة، مواصفات واضحة وثمن معروف</small>
         </span>
       </a>
+      <nav class="site-nav" aria-label="أقسام الموقع">
+        <a href="index.html" aria-current="page">السيارات</a>
+        <a href="favorites.html">المفضلة</a>
+        <a href="compare.html">المقارنة</a>
+      </nav>
       <p class="demo-note">نسخة تجريبية: البيانات والصور توضيحية</p>
     </div>
   </header>
@@ -75,7 +92,10 @@
         </div>
       </div>
       <div class="filter-actions">
-        <button id="reset" class="btn btn-ghost" type="button">مسح الفلاتر</button>
+        <div class="filter-buttons">
+          <button id="favOnly" class="btn btn-ghost" type="button" aria-pressed="false">❤ المفضلة فقط</button>
+          <button id="reset" class="btn btn-ghost" type="button">مسح الفلاتر</button>
+        </div>
         <p id="count" class="count" role="status" aria-live="polite"></p>
       </div>
     </section>
@@ -83,8 +103,8 @@
     <section id="results" class="grid" aria-label="نتائج البحث"></section>
 
     <div id="empty" class="empty" hidden>
-      <p>ما لقيناش سيارة بهاد المواصفات.</p>
-      <button class="btn btn-ghost" type="button" data-reset>مسح الفلاتر</button>
+      <p id="emptyMsg">ما لقيناش سيارة بهاد المواصفات.</p>
+      <button id="emptyAction" class="btn btn-ghost" type="button" data-reset>مسح الفلاتر</button>
     </div>
 
     <p id="load-error" class="empty" hidden>
