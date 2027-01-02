@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>المفضلة | معرض السيارات</title>
+  <meta name="description" content="السيارات اللي حفظتها فالمفضلة، محفوظة فالمتصفح ديالك باش ترجع ليهم بسهولة." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0e1116" />
+  <link rel="canonical" href="https://84747777.github.io/car-showcase/favorites.html" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e1116'/%3E%3Cpath d='M6 19h20l-2-6a3 3 0 0 0-2.8-2H10.8A3 3 0 0 0 8 13l-2 6zm2 0a3 3 0 1 0 6 0m4 0a3 3 0 1 0 6 0' fill='none' stroke='%23f0b429' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#fav-results">تجاوز إلى النتائج</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">🚘</span>
+        <span>
+          <strong>معرض السيارات</strong>
+          <small>سيارات مستعملة، مواصفات واضحة وثمن معروف</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="أقسام الموقع">
+        <span class="nav-lens" aria-hidden="true"></span>
+        <a href="index.html">السيارات</a>
+        <a href="catalog.html">الكتالوغ</a>
+        <a href="favorites.html" aria-current="page">المفضلة</a>
+        <a href="compare.html">المقارنة</a>
+      </nav>
+      <p class="demo-note">نسخة تجريبية: البيانات والصور توضيحية</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>المفضلة</h1>
+      <p class="lead">السيارات اللي دوزت على القلب ديالها. محفوظة فالمتصفح ديالك، حتى إلا سديت الصفحة.</p>
+    </section>
+
+    <p id="fav-count" class="count" role="status" aria-live="polite"></p>
+
+    <section id="fav-results" class="grid" aria-label="السيارات فالمفضلة"></section>
+
+    <div id="fav-empty" class="empty" hidden>
+      <p id="fav-empty-msg">ما عندك حتى سيارة فالمفضلة دابا.</p>
+      <a class="btn" href="index.html">شوف كل السيارات</a>
+    </div>
+
+    <p id="load-error" class="empty" hidden>
+      ما قدرناش نقراو لائحة السيارات. عاود حمّل الصفحة، ولا حلّها من سيرفر محلي:
+      <code>python3 -m http.server</code>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        معرض السيارات · نسخة تجريبية للعرض فقط، بلا بيع ولا وسيط.
+        الصور من Wikimedia Commons برخص حرة، والإسناد فـ
+        <a href="https://github.com/84747777/car-showcase#مصادر-الصور-والرخص" rel="noopener">README</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/nav-lens.js"></script>
+  <script src="js/favorites.js"></script>
+</body>
+</html>
