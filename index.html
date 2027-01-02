@@ -35,6 +35,7 @@
       </a>
       <nav class="site-nav" aria-label="أقسام الموقع">
         <a href="index.html" aria-current="page">السيارات</a>
+        <a href="catalog.html">الكتالوغ</a>
         <a href="favorites.html">المفضلة</a>
         <a href="compare.html">المقارنة</a>
       </nav>
@@ -49,6 +50,152 @@
         كل سيارة فيها المواصفات كاملة: السنة، المحرك، القوة، ناقل الحركة، الكيلومتراج،
         المدينة والثمن بالدرهم. فلتر باللي مهم ليك، ودخل لصفحة السيارة باش تشوف التفاصيل.
       </p>
+    </section>
+
+    <section class="stage" aria-labelledby="stage-title">
+      <div class="stage-inner">
+        <div class="stage-copy">
+          <p class="stage-kicker">أنيميشن SVG + CSS</p>
+          <h2 id="stage-title">فيراري كحلة</h2>
+          <p class="stage-text">
+            سيارة رياضية كحلة كتدخل للشاشة، العجلات كتدور، خطوط السرعة كتقطع، والضوء ديال الفرامل كيشتعل.
+            كلشي مرسوم بـSVG ومتحرك بـCSS — بلا فيديو، بلا صورة، وبلا أي مكتبة خارجية.
+          </p>
+          <p class="stage-note">رسم توضيحي مستوحى من السيارات الرياضية، ماشي صورة رسمية ديال فيراري.</p>
+        </div>
+
+        <div class="stage-car" aria-hidden="true">
+          <div class="speed-lines">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <svg class="car" viewBox="0 0 960 360" role="img" aria-label="سيارة رياضية سوداء">
+            <defs>
+              <linearGradient id="body" x1="0" y1="0" x2="0.15" y2="1">
+                <stop offset="0" stop-color="#5c6672"/>
+                <stop offset="0.22" stop-color="#2f363f"/>
+                <stop offset="0.55" stop-color="#171c23"/>
+                <stop offset="1" stop-color="#070a0f"/>
+              </linearGradient>
+              <linearGradient id="glass" x1="0.1" y1="0" x2="0.6" y2="1">
+                <stop offset="0" stop-color="#3c4d60"/>
+                <stop offset="0.55" stop-color="#141b24"/>
+                <stop offset="1" stop-color="#070b10"/>
+              </linearGradient>
+              <linearGradient id="beam" x1="1" y1="0" x2="0" y2="0">
+                <stop offset="0" stop-color="#cfe6ff" stop-opacity="0.55"/>
+                <stop offset="1" stop-color="#cfe6ff" stop-opacity="0"/>
+              </linearGradient>
+              <radialGradient id="roadGlow" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0" stop-color="#e11d2e" stop-opacity="0.22"/>
+                <stop offset="1" stop-color="#e11d2e" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0b0e13" stop-opacity="0.75"/>
+                <stop offset="1" stop-color="#0b0e13" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="470" cy="300" rx="430" ry="52" fill="url(#roadGlow)"/>
+            <ellipse cx="470" cy="250" rx="360" ry="120" fill="#1a2029" opacity="0.55" filter="blur(40px)"/>
+
+            <g class="car-body">
+              <!-- الظل الأرضي -->
+              <ellipse cx="470" cy="300" rx="360" ry="12" fill="#000" opacity="0.55"/>
+
+              <!-- الهيكل -->
+              <path class="shell" d="M48 246
+                C 62 232, 86 220, 118 212
+                L 150 202
+                C 196 192, 250 184, 300 176
+                C 344 169, 372 158, 400 144
+                C 436 116, 478 100, 528 96
+                C 582 92, 632 100, 676 118
+                L 748 148
+                C 806 158, 858 170, 886 184
+                C 900 192, 908 202, 908 214
+                L 906 244
+                C 900 256, 884 262, 862 262
+                L 800 262
+                A 84 84 0 0 0 632 262
+                L 328 262
+                A 78 78 0 0 0 172 262
+                L 96 262
+                C 66 262, 50 256, 46 248
+                Z" fill="url(#body)"/>
+
+              <!-- حافة علوية -->
+              <path d="M150 202 C 196 192, 250 184, 300 176 C 344 169, 372 158, 400 144 C 436 116, 478 100, 528 96 C 582 92, 632 100, 676 118 L 748 148 C 806 158, 858 170, 886 184"
+                fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M120 214 L 300 178" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="5" stroke-linecap="round"/>
+
+              <!-- ضوء أحمر على الحافة السفلية -->
+              <path d="M100 260 L 170 261 M332 261 L 630 261 M802 260 L 858 260" fill="none" stroke="#e11d2e" stroke-width="3.5" stroke-linecap="round" opacity="0.9"/>
+
+              <!-- الزجاج -->
+              <path class="glass" d="M404 146 C 438 118, 480 104, 528 101 C 574 99, 620 106, 660 122 L 706 146 C 660 152, 600 154, 528 153 C 470 152, 430 150, 404 146 Z" fill="url(#glass)"/>
+              <path d="M420 140 C 452 116, 488 106, 528 104 C 556 103, 584 106, 610 112" fill="none" stroke="rgba(200,225,255,0.4)" stroke-width="3" stroke-linecap="round"/>
+
+              <path d="M188 196 C 260 186, 320 176, 386 152" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+
+              <!-- خط الكتف -->
+              <path d="M300 206 C 420 194, 560 194, 700 206" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="7" stroke-linecap="round"/>
+
+              <!-- مدخل هوائي جانبي -->
+              <path d="M598 214 C 634 210, 668 212, 692 218 L 690 234 C 662 228, 628 226, 598 228 Z" fill="#06080c" stroke="rgba(255,255,255,0.10)"/>
+              <path d="M604 220 L 686 222" stroke="rgba(225,29,46,0.55)" stroke-width="2"/>
+
+              <!-- جناح خلفي صغير -->
+              <path d="M846 168 L 906 176 L 906 184 L 848 178 Z" fill="#0d1117" stroke="rgba(255,255,255,0.18)"/>
+
+              <!-- المصباح الأمامي -->
+              <path class="headlight" d="M56 234 C 74 226, 94 221, 114 219 L 117 229 C 96 231, 76 236, 60 245 Z" fill="#dff0ff" opacity="0.9"/>
+
+              <!-- الضوء الخلفي -->
+              <path class="taillight" d="M880 196 L 906 198 L 906 220 L 878 216 Z" fill="#ff2d4a"/>
+              <path d="M884 200 L 902 202" stroke="#ffb3c0" stroke-width="2" opacity="0.8"/>
+
+              <!-- العجلات -->
+              <g class="wheel wheel-front" transform="translate(250 234)">
+                <circle r="78" fill="#070a0e"/>
+                <circle r="78" fill="none" stroke="#1c2129" stroke-width="8"/>
+                <circle r="78" fill="none" stroke="#2b323c" stroke-width="1.5" opacity="0.7"/>
+                <circle r="50" fill="#101419" stroke="#2a313b" stroke-width="2"/>
+                <g class="spokes">
+                  <path d="M0 -47 L7 0 L0 47 L-7 0 Z" fill="#3d4551"/>
+                  <path d="M-47 0 L0 7 L47 0 L0 -7 Z" fill="#3d4551"/>
+                  <path d="M-33 -33 L0 0 L33 33 M33 -33 L0 0 L-33 33" stroke="#2b323c" stroke-width="5" fill="none"/>
+                </g>
+                <circle r="9" fill="#6a7480"/>
+                <path d="M-19 -17 A 27 27 0 0 1 14 -22" stroke="#e11d2e" stroke-width="6" fill="none" stroke-linecap="round"/>
+              </g>
+
+              <g class="wheel wheel-rear" transform="translate(712 234)">
+                <circle r="84" fill="#070a0e"/>
+                <circle r="84" fill="none" stroke="#1c2129" stroke-width="8"/>
+                <circle r="84" fill="none" stroke="#2b323c" stroke-width="1.5" opacity="0.7"/>
+                <circle r="54" fill="#101419" stroke="#2a313b" stroke-width="2"/>
+                <g class="spokes">
+                  <path d="M0 -51 L7 0 L0 51 L-7 0 Z" fill="#3d4551"/>
+                  <path d="M-51 0 L0 7 L51 0 L0 -7 Z" fill="#3d4551"/>
+                  <path d="M-36 -36 L0 0 L36 36 M36 -36 L0 0 L-36 36" stroke="#2b323c" stroke-width="5" fill="none"/>
+                </g>
+                <circle r="9" fill="#6a7480"/>
+                <path d="M-21 -18 A 29 29 0 0 1 15 -24" stroke="#e11d2e" stroke-width="6" fill="none" stroke-linecap="round"/>
+              </g>
+
+              <!-- انعكاس أرضي -->
+              <path d="M120 262 H860 L840 300 H140 Z" fill="url(#floor)" opacity="0.5"/>
+            </g>
+
+            <!-- الطريق -->
+            <g class="road">
+              <path d="M0 300 H960" stroke="rgba(255,255,255,0.12)" stroke-width="3"/>
+              <path class="road-dashes" d="M-60 300 H180 M260 300 H500 M580 300 H820 M900 300 H1140" stroke="rgba(240,180,41,0.55)" stroke-width="4" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
     </section>
 
     <section class="filters" aria-label="البحث والفلترة">
@@ -124,6 +271,7 @@
   </footer>
 
   <script src="js/app.js"></script>
+  <script src="js/stage.js"></script>
   <script src="js/list.js"></script>
 </body>
 </html>

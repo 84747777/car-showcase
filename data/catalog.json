@@ -1,0 +1,2017 @@
+{
+ "updated": "2027-01",
+ "note": "كتالوغ تجريبي: الأرقام حسب المواصفات الرسمية المعلنة، وقد تختلف حسب النسخة والسنة والسوق. الصور في صفحات السيارات توضيحية.",
+ "brands": [
+  {
+   "id": "ferrari",
+   "name": "فيراري",
+   "country": "إيطاليا",
+   "types": [
+    {
+     "name": "رياضية",
+     "models": [
+      {
+       "name": "296 GTB",
+       "years": "2021 – الآن",
+       "type": "رياضية",
+       "engine": "3.0 V6 توين توربو + محرك كهربائي",
+       "power": "830 حصان",
+       "torque": "740 نيوتن·متر",
+       "accel": "2.9 ثانية",
+       "top": "330 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "عداد رقمي + شاشة ركاب 8.8 بوصة",
+       "boot": "201 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "ferrari-296-gtb"
+      },
+      {
+       "name": "SF90 Stradale",
+       "years": "2019 – الآن",
+       "type": "رياضية",
+       "engine": "4.0 V8 توين توربو + 3 محركات كهربائية",
+       "power": "1000 حصان",
+       "torque": "800 نيوتن·متر",
+       "accel": "2.5 ثانية",
+       "top": "340 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "رباعي",
+       "seats": "2",
+       "screen": "شاشة منحنية 16 بوصة",
+       "boot": "74 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "ferrari-sf90-stradale"
+      },
+      {
+       "name": "812 Superfast",
+       "years": "2017 – 2024",
+       "type": "رياضية",
+       "engine": "6.5 V12",
+       "power": "800 حصان",
+       "torque": "718 نيوتن·متر",
+       "accel": "2.9 ثانية",
+       "top": "340 كم/س",
+       "gearbox": "7 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "شاشة 8.4 بوصة",
+       "boot": "320 لتر",
+       "fuel": "بنزين",
+       "id": "ferrari-812-superfast"
+      },
+      {
+       "name": "F8 Tributo",
+       "years": "2019 – 2023",
+       "type": "رياضية",
+       "engine": "3.9 V8 توين توربو",
+       "power": "720 حصان",
+       "torque": "770 نيوتن·متر",
+       "accel": "2.9 ثانية",
+       "top": "340 كم/س",
+       "gearbox": "7 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "شاشة ركاب 7 بوصة",
+       "boot": "200 لتر",
+       "fuel": "بنزين",
+       "id": "ferrari-f8-tributo"
+      },
+      {
+       "name": "488 GTB",
+       "years": "2015 – 2019",
+       "type": "رياضية",
+       "engine": "3.9 V8 توين توربو",
+       "power": "670 حصان",
+       "torque": "760 نيوتن·متر",
+       "accel": "3.0 ثانية",
+       "top": "330 كم/س",
+       "gearbox": "7 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "شاشة 6.5 بوصة",
+       "boot": "230 لتر",
+       "fuel": "بنزين",
+       "id": "ferrari-488-gtb"
+      },
+      {
+       "name": "LaFerrari",
+       "years": "2013 – 2018",
+       "type": "رياضية",
+       "engine": "6.3 V12 + محرك كهربائي",
+       "power": "963 حصان",
+       "torque": "900 نيوتن·متر",
+       "accel": "2.6 ثانية",
+       "top": "350 كم/س",
+       "gearbox": "7 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "عدادات رقمية بالكامل",
+       "boot": "—",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "ferrari-laferrari"
+      }
+     ]
+    },
+    {
+     "name": "كوبيه",
+     "models": [
+      {
+       "name": "Roma",
+       "years": "2020 – الآن",
+       "type": "كوبيه",
+       "engine": "3.9 V8 توين توربو",
+       "power": "620 حصان",
+       "torque": "760 نيوتن·متر",
+       "accel": "3.4 ثانية",
+       "top": "320 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "4 (2+2)",
+       "screen": "شاشة مركزية 8.4 بوصة + عدادات 16 بوصة",
+       "boot": "272 لتر",
+       "fuel": "بنزين",
+       "id": "ferrari-roma"
+      },
+      {
+       "name": "Portofino M",
+       "years": "2020 – الآن",
+       "type": "كوبيه",
+       "engine": "3.9 V8 توين توربو",
+       "power": "620 حصان",
+       "torque": "760 نيوتن·متر",
+       "accel": "3.5 ثانية",
+       "top": "320 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "4 (2+2)",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "292 لتر",
+       "fuel": "بنزين",
+       "id": "ferrari-portofino-m"
+      },
+      {
+       "name": "12Cilindri",
+       "years": "2024 – الآن",
+       "type": "كوبيه",
+       "engine": "6.5 V12",
+       "power": "830 حصان",
+       "torque": "678 نيوتن·متر",
+       "accel": "2.9 ثانية",
+       "top": "340 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "شاشة 10.25 بوصة + شاشة ركاب",
+       "boot": "270 لتر",
+       "fuel": "بنزين",
+       "id": "ferrari-12cilindri"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Purosangue",
+       "years": "2022 – الآن",
+       "type": "SUV",
+       "engine": "6.5 V12",
+       "power": "725 حصان",
+       "torque": "716 نيوتن·متر",
+       "accel": "3.3 ثانية",
+       "top": "310 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "رباعي",
+       "seats": "4",
+       "screen": "شاشة ركاب 10.25 بوصة",
+       "boot": "473 لتر",
+       "fuel": "بنزين",
+       "id": "ferrari-purosangue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lamborghini",
+   "name": "لامبورغيني",
+   "country": "إيطاليا",
+   "types": [
+    {
+     "name": "رياضية",
+     "models": [
+      {
+       "name": "Revuelto",
+       "years": "2023 – الآن",
+       "type": "رياضية",
+       "engine": "6.5 V12 + 3 محركات كهربائية",
+       "power": "1015 حصان",
+       "torque": "725 نيوتن·متر",
+       "accel": "2.5 ثانية",
+       "top": "350 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "رباعي",
+       "seats": "2",
+       "screen": "شاشة 8.4 بوصة + عدادات 12.3 + شاشة ركاب 9.1",
+       "boot": "155 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "lamborghini-revuelto"
+      },
+      {
+       "name": "Huracán EVO",
+       "years": "2019 – 2024",
+       "type": "رياضية",
+       "engine": "5.2 V10",
+       "power": "640 حصان",
+       "torque": "600 نيوتن·متر",
+       "accel": "2.9 ثانية",
+       "top": "325 كم/س",
+       "gearbox": "7 سرعات DCT",
+       "drive": "رباعي",
+       "seats": "2",
+       "screen": "شاشة 8.4 بوصة",
+       "boot": "100 لتر",
+       "fuel": "بنزين",
+       "id": "lamborghini-huracán-evo"
+      },
+      {
+       "name": "Aventador SVJ",
+       "years": "2018 – 2021",
+       "type": "رياضية",
+       "engine": "6.5 V12",
+       "power": "770 حصان",
+       "torque": "720 نيوتن·متر",
+       "accel": "2.8 ثانية",
+       "top": "350 كم/س",
+       "gearbox": "7 سرعات ISR",
+       "drive": "رباعي",
+       "seats": "2",
+       "screen": "عدادات رقمية TFT",
+       "boot": "110 لتر",
+       "fuel": "بنزين",
+       "id": "lamborghini-aventador-svj"
+      },
+      {
+       "name": "Gallardo LP560-4",
+       "years": "2008 – 2013",
+       "type": "رياضية",
+       "engine": "5.2 V10",
+       "power": "560 حصان",
+       "torque": "540 نيوتن·متر",
+       "accel": "3.7 ثانية",
+       "top": "325 كم/س",
+       "gearbox": "6 سرعات E-gear",
+       "drive": "رباعي",
+       "seats": "2",
+       "screen": "شاشة صغيرة + عدادات تقليدية",
+       "boot": "110 لتر",
+       "fuel": "بنزين",
+       "id": "lamborghini-gallardo-lp560-4"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Urus",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "4.0 V8 توين توربو",
+       "power": "650 حصان",
+       "torque": "850 نيوتن·متر",
+       "accel": "3.6 ثانية",
+       "top": "305 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10.1 بوصة + شاشة سفلية 8.6 + عدادات 12.3",
+       "boot": "616 لتر",
+       "fuel": "بنزين",
+       "id": "lamborghini-urus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "porsche",
+   "name": "بورش",
+   "country": "ألمانيا",
+   "types": [
+    {
+     "name": "رياضية",
+     "models": [
+      {
+       "name": "911 Carrera S (992)",
+       "years": "2019 – الآن",
+       "type": "رياضية",
+       "engine": "3.0 فلات 6 توين توربو",
+       "power": "450 حصان",
+       "torque": "530 نيوتن·متر",
+       "accel": "3.5 ثانية",
+       "top": "308 كم/س",
+       "gearbox": "8 سرعات PDK",
+       "drive": "خلفي",
+       "seats": "4",
+       "screen": "شاشة 10.9 بوصة",
+       "boot": "132 لتر (أمامي)",
+       "fuel": "بنزين",
+       "id": "porsche-911-carrera-s-992"
+      },
+      {
+       "name": "911 Turbo S (992)",
+       "years": "2020 – الآن",
+       "type": "رياضية",
+       "engine": "3.8 فلات 6 توين توربو",
+       "power": "650 حصان",
+       "torque": "800 نيوتن·متر",
+       "accel": "2.7 ثانية",
+       "top": "330 كم/س",
+       "gearbox": "8 سرعات PDK",
+       "drive": "رباعي",
+       "seats": "4",
+       "screen": "شاشة 10.9 بوصة",
+       "boot": "128 لتر (أمامي)",
+       "fuel": "بنزين",
+       "id": "porsche-911-turbo-s-992"
+      },
+      {
+       "name": "911 GT3 (992)",
+       "years": "2021 – الآن",
+       "type": "رياضية",
+       "engine": "4.0 فلات 6 طبيعي التنفس",
+       "power": "510 حصان",
+       "torque": "470 نيوتن·متر",
+       "accel": "3.4 ثانية",
+       "top": "318 كم/س",
+       "gearbox": "7 سرعات PDK / 6 يدوي",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "شاشة 10.9 بوصة",
+       "boot": "132 لتر (أمامي)",
+       "fuel": "بنزين",
+       "id": "porsche-911-gt3-992"
+      }
+     ]
+    },
+    {
+     "name": "كوبيه",
+     "models": [
+      {
+       "name": "718 Cayman",
+       "years": "2016 – الآن",
+       "type": "كوبيه",
+       "engine": "2.0 فلات 4 توربو",
+       "power": "300 حصان",
+       "torque": "380 نيوتن·متر",
+       "accel": "4.9 ثانية",
+       "top": "275 كم/س",
+       "gearbox": "6 يدوي / 7 PDK",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "شاشة 7 بوصة",
+       "boot": "150 + 150 لتر",
+       "fuel": "بنزين",
+       "id": "porsche-718-cayman"
+      }
+     ]
+    },
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "Taycan Turbo S",
+       "years": "2019 – الآن",
+       "type": "سيدان",
+       "engine": "محركان كهربائيان",
+       "power": "761 حصان",
+       "torque": "1050 نيوتن·متر",
+       "accel": "2.8 ثانية",
+       "top": "260 كم/س",
+       "gearbox": "ناقل بسرعتين",
+       "drive": "رباعي",
+       "seats": "4",
+       "screen": "شاشة منحنية 16.8 + شاشة 10.9",
+       "boot": "407 لتر",
+       "fuel": "كهربائي",
+       "id": "porsche-taycan-turbo-s"
+      },
+      {
+       "name": "Panamera 4S",
+       "years": "2016 – الآن",
+       "type": "سيدان",
+       "engine": "2.9 V6 توين توربو",
+       "power": "440 حصان",
+       "torque": "550 نيوتن·متر",
+       "accel": "4.4 ثانية",
+       "top": "289 كم/س",
+       "gearbox": "8 سرعات PDK",
+       "drive": "رباعي",
+       "seats": "4",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "495 لتر",
+       "fuel": "بنزين",
+       "id": "porsche-panamera-4s"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Macan S",
+       "years": "2019 – الآن",
+       "type": "SUV",
+       "engine": "2.9 V6 توين توربو",
+       "power": "380 حصان",
+       "torque": "520 نيوتن·متر",
+       "accel": "4.6 ثانية",
+       "top": "261 كم/س",
+       "gearbox": "7 سرعات PDK",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10.9 بوصة",
+       "boot": "500 لتر",
+       "fuel": "بنزين",
+       "id": "porsche-macan-s"
+      },
+      {
+       "name": "Cayenne S",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "2.9 V6 توين توربو",
+       "power": "440 حصان",
+       "torque": "550 نيوتن·متر",
+       "accel": "5.2 ثانية",
+       "top": "265 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "772 لتر",
+       "fuel": "بنزين",
+       "id": "porsche-cayenne-s"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bmw",
+   "name": "بي إم دبليو",
+   "country": "ألمانيا",
+   "types": [
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "M3 Competition",
+       "years": "2021 – الآن",
+       "type": "سيدان",
+       "engine": "3.0 سداسي توين توربو",
+       "power": "510 حصان",
+       "torque": "650 نيوتن·متر",
+       "accel": "3.9 ثانية",
+       "top": "290 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "خلفي / رباعي",
+       "seats": "5",
+       "screen": "شاشة منحنية 14.9 + عدادات 12.3",
+       "boot": "480 لتر",
+       "fuel": "بنزين",
+       "id": "bmw-m3-competition"
+      },
+      {
+       "name": "M5 Competition (F90)",
+       "years": "2018 – 2023",
+       "type": "سيدان",
+       "engine": "4.4 V8 توين توربو",
+       "power": "625 حصان",
+       "torque": "750 نيوتن·متر",
+       "accel": "3.3 ثانية",
+       "top": "305 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "530 لتر",
+       "fuel": "بنزين",
+       "id": "bmw-m5-competition-f90"
+      },
+      {
+       "name": "320i (G20)",
+       "years": "2019 – الآن",
+       "type": "سيدان",
+       "engine": "2.0 رباعي توربو",
+       "power": "184 حصان",
+       "torque": "300 نيوتن·متر",
+       "accel": "7.4 ثانية",
+       "top": "240 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة 10.25 / 12.3 بوصة",
+       "boot": "480 لتر",
+       "fuel": "بنزين",
+       "id": "bmw-320i-g20"
+      },
+      {
+       "name": "520d (G30)",
+       "years": "2017 – 2023",
+       "type": "سيدان",
+       "engine": "2.0 ديزل توربو",
+       "power": "190 حصان",
+       "torque": "400 نيوتن·متر",
+       "accel": "7.5 ثانية",
+       "top": "235 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "530 لتر",
+       "fuel": "ديزل",
+       "id": "bmw-520d-g30"
+      },
+      {
+       "name": "i4 eDrive40",
+       "years": "2021 – الآن",
+       "type": "سيدان",
+       "engine": "محرك كهربائي واحد",
+       "power": "340 حصان",
+       "torque": "430 نيوتن·متر",
+       "accel": "5.7 ثانية",
+       "top": "190 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة منحنية 14.9 بوصة",
+       "boot": "470 لتر",
+       "fuel": "كهربائي",
+       "id": "bmw-i4-edrive40"
+      }
+     ]
+    },
+    {
+     "name": "كوبيه",
+     "models": [
+      {
+       "name": "M4 Competition",
+       "years": "2021 – الآن",
+       "type": "كوبيه",
+       "engine": "3.0 سداسي توين توربو",
+       "power": "510 حصان",
+       "torque": "650 نيوتن·متر",
+       "accel": "3.9 ثانية",
+       "top": "290 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "خلفي / رباعي",
+       "seats": "4",
+       "screen": "شاشة منحنية 14.9 + عدادات 12.3",
+       "boot": "440 لتر",
+       "fuel": "بنزين",
+       "id": "bmw-m4-competition"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "X5 xDrive40i",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "3.0 سداسي توربو",
+       "power": "340 حصان",
+       "torque": "450 نيوتن·متر",
+       "accel": "5.5 ثانية",
+       "top": "243 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 12.3 بوصة + عدادات 12.3",
+       "boot": "645 لتر",
+       "fuel": "بنزين",
+       "id": "bmw-x5-xdrive40i"
+      },
+      {
+       "name": "iX xDrive50",
+       "years": "2021 – الآن",
+       "type": "SUV",
+       "engine": "محركان كهربائيان",
+       "power": "523 حصان",
+       "torque": "765 نيوتن·متر",
+       "accel": "4.6 ثانية",
+       "top": "200 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة منحنية 14.9 بوصة",
+       "boot": "500 لتر",
+       "fuel": "كهربائي",
+       "id": "bmw-ix-xdrive50"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mercedes",
+   "name": "مرسيدس-بنز",
+   "country": "ألمانيا",
+   "types": [
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "C200 (W206)",
+       "years": "2021 – الآن",
+       "type": "سيدان",
+       "engine": "2.0 توربو + مايلد هايبرد",
+       "power": "204 حصان",
+       "torque": "300 نيوتن·متر",
+       "accel": "7.3 ثانية",
+       "top": "246 كم/س",
+       "gearbox": "9 سرعات أوتوماتيك",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة عمودية 11.9 بوصة",
+       "boot": "455 لتر",
+       "fuel": "بنزين",
+       "id": "mercedes-c200-w206"
+      },
+      {
+       "name": "E300 (W213)",
+       "years": "2016 – 2023",
+       "type": "سيدان",
+       "engine": "2.0 توربو",
+       "power": "258 حصان",
+       "torque": "370 نيوتن·متر",
+       "accel": "6.2 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "9 سرعات أوتوماتيك",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "540 لتر",
+       "fuel": "بنزين",
+       "id": "mercedes-e300-w213"
+      },
+      {
+       "name": "S500 4MATIC (W223)",
+       "years": "2020 – الآن",
+       "type": "سيدان",
+       "engine": "3.0 سداسي + مايلد هايبرد",
+       "power": "435 حصان",
+       "torque": "520 نيوتن·متر",
+       "accel": "4.9 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "9 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة عمودية 12.8 + عدادات 12.3",
+       "boot": "550 لتر",
+       "fuel": "بنزين",
+       "id": "mercedes-s500-4matic-w223"
+      },
+      {
+       "name": "AMG GT 63 S 4-door",
+       "years": "2018 – الآن",
+       "type": "سيدان",
+       "engine": "4.0 V8 توين توربو",
+       "power": "639 حصان",
+       "torque": "900 نيوتن·متر",
+       "accel": "3.2 ثانية",
+       "top": "315 كم/س",
+       "gearbox": "9 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "4",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "456 لتر",
+       "fuel": "بنزين",
+       "id": "mercedes-amg-gt-63-s-4-door"
+      },
+      {
+       "name": "EQE 350+",
+       "years": "2022 – الآن",
+       "type": "سيدان",
+       "engine": "محرك كهربائي واحد",
+       "power": "292 حصان",
+       "torque": "565 نيوتن·متر",
+       "accel": "6.4 ثانية",
+       "top": "210 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة عمودية 12.8 بوصة",
+       "boot": "430 لتر",
+       "fuel": "كهربائي",
+       "id": "mercedes-eqe-350+"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "G63 AMG",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "4.0 V8 توين توربو",
+       "power": "585 حصان",
+       "torque": "850 نيوتن·متر",
+       "accel": "4.5 ثانية",
+       "top": "220 كم/س",
+       "gearbox": "9 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "667 لتر",
+       "fuel": "بنزين",
+       "id": "mercedes-g63-amg"
+      },
+      {
+       "name": "GLE 450 4MATIC",
+       "years": "2019 – الآن",
+       "type": "SUV",
+       "engine": "3.0 سداسي + مايلد هايبرد",
+       "power": "381 حصان",
+       "torque": "500 نيوتن·متر",
+       "accel": "5.7 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "9 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "630 لتر",
+       "fuel": "بنزين",
+       "id": "mercedes-gle-450-4matic"
+      }
+     ]
+    },
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "A200 (W177)",
+       "years": "2018 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.3 توربو",
+       "power": "163 حصان",
+       "torque": "250 نيوتن·متر",
+       "accel": "8.0 ثانية",
+       "top": "225 كم/س",
+       "gearbox": "7 سرعات DCT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "370 لتر",
+       "fuel": "بنزين",
+       "id": "mercedes-a200-w177"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "audi",
+   "name": "أودي",
+   "country": "ألمانيا",
+   "types": [
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "A3 Sportback 35 TFSI",
+       "years": "2020 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.5 توربو",
+       "power": "150 حصان",
+       "torque": "250 نيوتن·متر",
+       "accel": "8.4 ثانية",
+       "top": "224 كم/س",
+       "gearbox": "7 سرعات S tronic",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10.1 بوصة",
+       "boot": "380 لتر",
+       "fuel": "بنزين",
+       "id": "audi-a3-sportback-35-tfsi"
+      }
+     ]
+    },
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "A4 40 TFSI",
+       "years": "2019 – الآن",
+       "type": "سيدان",
+       "engine": "2.0 توربو",
+       "power": "204 حصان",
+       "torque": "320 نيوتن·متر",
+       "accel": "7.3 ثانية",
+       "top": "241 كم/س",
+       "gearbox": "7 سرعات S tronic",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10.1 بوصة",
+       "boot": "460 لتر",
+       "fuel": "بنزين",
+       "id": "audi-a4-40-tfsi"
+      },
+      {
+       "name": "A6 45 TFSI",
+       "years": "2018 – الآن",
+       "type": "سيدان",
+       "engine": "2.0 توربو",
+       "power": "265 حصان",
+       "torque": "370 نيوتن·متر",
+       "accel": "6.0 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "7 سرعات S tronic",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10.1 + شاشة سفلية 8.6",
+       "boot": "530 لتر",
+       "fuel": "بنزين",
+       "id": "audi-a6-45-tfsi"
+      },
+      {
+       "name": "RS6 Avant",
+       "years": "2019 – الآن",
+       "type": "سيدان",
+       "engine": "4.0 V8 توين توربو",
+       "power": "600 حصان",
+       "torque": "800 نيوتن·متر",
+       "accel": "3.6 ثانية",
+       "top": "305 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10.1 بوصة",
+       "boot": "565 لتر",
+       "fuel": "بنزين",
+       "id": "audi-rs6-avant"
+      },
+      {
+       "name": "e-tron GT quattro",
+       "years": "2021 – الآن",
+       "type": "سيدان",
+       "engine": "محركان كهربائيان",
+       "power": "530 حصان",
+       "torque": "630 نيوتن·متر",
+       "accel": "4.1 ثانية",
+       "top": "245 كم/س",
+       "gearbox": "ناقل بسرعتين",
+       "drive": "رباعي",
+       "seats": "4",
+       "screen": "شاشة 10.1 + عدادات 12.3",
+       "boot": "405 لتر",
+       "fuel": "كهربائي",
+       "id": "audi-e-tron-gt-quattro"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Q5 45 TFSI",
+       "years": "2017 – الآن",
+       "type": "SUV",
+       "engine": "2.0 توربو",
+       "power": "265 حصان",
+       "torque": "370 نيوتن·متر",
+       "accel": "6.1 ثانية",
+       "top": "240 كم/س",
+       "gearbox": "7 سرعات S tronic",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10.1 بوصة",
+       "boot": "520 لتر",
+       "fuel": "بنزين",
+       "id": "audi-q5-45-tfsi"
+      },
+      {
+       "name": "Q7 55 TFSI",
+       "years": "2019 – الآن",
+       "type": "SUV",
+       "engine": "3.0 V6 توربو",
+       "power": "340 حصان",
+       "torque": "500 نيوتن·متر",
+       "accel": "5.6 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "7",
+       "screen": "شاشة علوية 10.1 + سفلية 8.6",
+       "boot": "740 لتر",
+       "fuel": "بنزين",
+       "id": "audi-q7-55-tfsi"
+      }
+     ]
+    },
+    {
+     "name": "رياضية",
+     "models": [
+      {
+       "name": "R8 V10 Performance",
+       "years": "2015 – 2023",
+       "type": "رياضية",
+       "engine": "5.2 V10",
+       "power": "620 حصان",
+       "torque": "580 نيوتن·متر",
+       "accel": "3.1 ثانية",
+       "top": "331 كم/س",
+       "gearbox": "7 سرعات S tronic",
+       "drive": "رباعي",
+       "seats": "2",
+       "screen": "عدادات رقمية 12.3",
+       "boot": "112 لتر",
+       "fuel": "بنزين",
+       "id": "audi-r8-v10-performance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toyota",
+   "name": "تويوتا",
+   "country": "اليابان",
+   "types": [
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "Corolla 1.8 Hybrid",
+       "years": "2019 – الآن",
+       "type": "سيدان",
+       "engine": "1.8 هايبرد",
+       "power": "122 حصان",
+       "torque": "—",
+       "accel": "10.9 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 / 10.5 بوصة",
+       "boot": "471 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "toyota-corolla-18-hybrid"
+      },
+      {
+       "name": "Camry 2.5 Hybrid",
+       "years": "2018 – الآن",
+       "type": "سيدان",
+       "engine": "2.5 هايبرد",
+       "power": "218 حصان",
+       "torque": "—",
+       "accel": "8.3 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 9 بوصة",
+       "boot": "428 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "toyota-camry-25-hybrid"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "RAV4 2.5 Hybrid AWD",
+       "years": "2019 – الآن",
+       "type": "SUV",
+       "engine": "2.5 هايبرد",
+       "power": "222 حصان",
+       "torque": "—",
+       "accel": "8.1 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "CVT",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10.5 بوصة",
+       "boot": "580 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "toyota-rav4-25-hybrid-awd"
+      },
+      {
+       "name": "Land Cruiser 300",
+       "years": "2021 – الآن",
+       "type": "SUV",
+       "engine": "3.5 V6 توين توربو",
+       "power": "409 حصان",
+       "torque": "650 نيوتن·متر",
+       "accel": "6.7 ثانية",
+       "top": "210 كم/س",
+       "gearbox": "10 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "7",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "1131 لتر",
+       "fuel": "بنزين",
+       "id": "toyota-land-cruiser-300"
+      }
+     ]
+    },
+    {
+     "name": "بيك أب",
+     "models": [
+      {
+       "name": "Hilux 2.8 D-4D",
+       "years": "2015 – الآن",
+       "type": "بيك أب",
+       "engine": "2.8 ديزل توربو",
+       "power": "204 حصان",
+       "torque": "500 نيوتن·متر",
+       "accel": "10.7 ثانية",
+       "top": "175 كم/س",
+       "gearbox": "6 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "— (صندوق مفتوح)",
+       "fuel": "ديزل",
+       "id": "toyota-hilux-28-d-4d"
+      }
+     ]
+    },
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "Yaris 1.5 Hybrid",
+       "years": "2020 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.5 هايبرد",
+       "power": "116 حصان",
+       "torque": "—",
+       "accel": "9.7 ثانية",
+       "top": "175 كم/س",
+       "gearbox": "CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 9 بوصة",
+       "boot": "286 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "toyota-yaris-15-hybrid"
+      },
+      {
+       "name": "Prius 1.8 Hybrid",
+       "years": "2015 – 2022",
+       "type": "هاتشباك",
+       "engine": "1.8 هايبرد",
+       "power": "122 حصان",
+       "torque": "—",
+       "accel": "10.6 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 7 بوصة",
+       "boot": "502 لتر",
+       "fuel": "هايبرد (بنزين + كهرباء)",
+       "id": "toyota-prius-18-hybrid"
+      }
+     ]
+    },
+    {
+     "name": "كوبيه",
+     "models": [
+      {
+       "name": "GR Supra 3.0",
+       "years": "2019 – الآن",
+       "type": "كوبيه",
+       "engine": "3.0 سداسي توربو",
+       "power": "340 حصان",
+       "torque": "500 نيوتن·متر",
+       "accel": "4.3 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "خلفي",
+       "seats": "2",
+       "screen": "شاشة 8.8 بوصة",
+       "boot": "290 لتر",
+       "fuel": "بنزين",
+       "id": "toyota-gr-supra-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nissan",
+   "name": "نيسان",
+   "country": "اليابان",
+   "types": [
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "Sunny 1.6",
+       "years": "2011 – الآن",
+       "type": "سيدان",
+       "engine": "1.6 بنزين",
+       "power": "102 حصان",
+       "torque": "145 نيوتن·متر",
+       "accel": "11.7 ثانية",
+       "top": "175 كم/س",
+       "gearbox": "CVT / 5 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 7 بوصة",
+       "boot": "490 لتر",
+       "fuel": "بنزين",
+       "id": "nissan-sunny-16"
+      },
+      {
+       "name": "Altima 2.5",
+       "years": "2019 – الآن",
+       "type": "سيدان",
+       "engine": "2.5 بنزين",
+       "power": "188 حصان",
+       "torque": "244 نيوتن·متر",
+       "accel": "8.0 ثانية",
+       "top": "210 كم/س",
+       "gearbox": "CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "436 لتر",
+       "fuel": "بنزين",
+       "id": "nissan-altima-25"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "X-Trail 2.5",
+       "years": "2021 – الآن",
+       "type": "SUV",
+       "engine": "2.5 بنزين",
+       "power": "181 حصان",
+       "torque": "245 نيوتن·متر",
+       "accel": "9.6 ثانية",
+       "top": "200 كم/س",
+       "gearbox": "CVT",
+       "drive": "رباعي",
+       "seats": "5 / 7",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "585 لتر",
+       "fuel": "بنزين",
+       "id": "nissan-x-trail-25"
+      },
+      {
+       "name": "Patrol 5.6 V8",
+       "years": "2010 – الآن",
+       "type": "SUV",
+       "engine": "5.6 V8",
+       "power": "400 حصان",
+       "torque": "560 نيوتن·متر",
+       "accel": "6.6 ثانية",
+       "top": "210 كم/س",
+       "gearbox": "7 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "8",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "550 لتر",
+       "fuel": "بنزين",
+       "id": "nissan-patrol-56-v8"
+      },
+      {
+       "name": "Juke 1.0 DIG-T",
+       "years": "2019 – الآن",
+       "type": "SUV",
+       "engine": "1.0 توربو",
+       "power": "117 حصان",
+       "torque": "180 نيوتن·متر",
+       "accel": "10.4 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "6 يدوي / 7 DCT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "422 لتر",
+       "fuel": "بنزين",
+       "id": "nissan-juke-10-dig-t"
+      }
+     ]
+    },
+    {
+     "name": "رياضية",
+     "models": [
+      {
+       "name": "GT-R R35",
+       "years": "2007 – الآن",
+       "type": "رياضية",
+       "engine": "3.8 V6 توين توربو",
+       "power": "570 حصان",
+       "torque": "637 نيوتن·متر",
+       "accel": "2.8 ثانية",
+       "top": "315 كم/س",
+       "gearbox": "6 سرعات DCT",
+       "drive": "رباعي",
+       "seats": "4",
+       "screen": "شاشة 8 بوصة + عدادات رقمية",
+       "boot": "315 لتر",
+       "fuel": "بنزين",
+       "id": "nissan-gt-r-r35"
+      }
+     ]
+    },
+    {
+     "name": "بيك أب",
+     "models": [
+      {
+       "name": "Navara 2.5 dCi",
+       "years": "2015 – الآن",
+       "type": "بيك أب",
+       "engine": "2.5 ديزل توربو",
+       "power": "190 حصان",
+       "torque": "450 نيوتن·متر",
+       "accel": "10.8 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "7 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "— (صندوق مفتوح)",
+       "fuel": "ديزل",
+       "id": "nissan-navara-25-dci"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volkswagen",
+   "name": "فولكس فاغن",
+   "country": "ألمانيا",
+   "types": [
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "Golf GTI (Mk8)",
+       "years": "2019 – الآن",
+       "type": "هاتشباك",
+       "engine": "2.0 توربو",
+       "power": "245 حصان",
+       "torque": "370 نيوتن·متر",
+       "accel": "6.3 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "7 سرعات DSG",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10 بوصة",
+       "boot": "374 لتر",
+       "fuel": "بنزين",
+       "id": "volkswagen-golf-gti-mk8"
+      },
+      {
+       "name": "Golf R (Mk8)",
+       "years": "2020 – الآن",
+       "type": "هاتشباك",
+       "engine": "2.0 توربو",
+       "power": "320 حصان",
+       "torque": "420 نيوتن·متر",
+       "accel": "4.7 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "7 سرعات DSG",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10 بوصة",
+       "boot": "374 لتر",
+       "fuel": "بنزين",
+       "id": "volkswagen-golf-r-mk8"
+      },
+      {
+       "name": "Polo 1.0 TSI",
+       "years": "2017 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.0 توربو",
+       "power": "95 حصان",
+       "torque": "175 نيوتن·متر",
+       "accel": "10.8 ثانية",
+       "top": "187 كم/س",
+       "gearbox": "5 يدوي / 7 DSG",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "351 لتر",
+       "fuel": "بنزين",
+       "id": "volkswagen-polo-10-tsi"
+      }
+     ]
+    },
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "Passat 2.0 TDI",
+       "years": "2014 – 2023",
+       "type": "سيدان",
+       "engine": "2.0 ديزل توربو",
+       "power": "150 حصان",
+       "torque": "340 نيوتن·متر",
+       "accel": "8.7 ثانية",
+       "top": "220 كم/س",
+       "gearbox": "6 سرعات DSG",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 9.2 بوصة",
+       "boot": "586 لتر",
+       "fuel": "ديزل",
+       "id": "volkswagen-passat-20-tdi"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Tiguan 2.0 TSI",
+       "years": "2016 – الآن",
+       "type": "SUV",
+       "engine": "2.0 توربو",
+       "power": "190 حصان",
+       "torque": "320 نيوتن·متر",
+       "accel": "7.7 ثانية",
+       "top": "214 كم/س",
+       "gearbox": "7 سرعات DSG",
+       "drive": "رباعي",
+       "seats": "5 / 7",
+       "screen": "شاشة 9.2 بوصة",
+       "boot": "615 لتر",
+       "fuel": "بنزين",
+       "id": "volkswagen-tiguan-20-tsi"
+      },
+      {
+       "name": "Touareg 3.0 V6 TDI",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "3.0 V6 ديزل",
+       "power": "286 حصان",
+       "torque": "600 نيوتن·متر",
+       "accel": "6.1 ثانية",
+       "top": "235 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 15 بوصة",
+       "boot": "810 لتر",
+       "fuel": "ديزل",
+       "id": "volkswagen-touareg-30-v6-tdi"
+      },
+      {
+       "name": "ID.4 Pro",
+       "years": "2020 – الآن",
+       "type": "SUV",
+       "engine": "محرك كهربائي واحد",
+       "power": "204 حصان",
+       "torque": "310 نيوتن·متر",
+       "accel": "8.5 ثانية",
+       "top": "160 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة 12 بوصة",
+       "boot": "543 لتر",
+       "fuel": "كهربائي",
+       "id": "volkswagen-id4-pro"
+      }
+     ]
+    },
+    {
+     "name": "بيك أب",
+     "models": [
+      {
+       "name": "Amarok 3.0 V6 TDI",
+       "years": "2022 – الآن",
+       "type": "بيك أب",
+       "engine": "3.0 V6 ديزل",
+       "power": "240 حصان",
+       "torque": "600 نيوتن·متر",
+       "accel": "8.8 ثانية",
+       "top": "190 كم/س",
+       "gearbox": "10 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة عمودية 12 بوصة",
+       "boot": "— (صندوق مفتوح)",
+       "fuel": "ديزل",
+       "id": "volkswagen-amarok-30-v6-tdi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "renault",
+   "name": "رينو",
+   "country": "فرنسا",
+   "types": [
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "Clio 1.0 TCe",
+       "years": "2019 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.0 توربو",
+       "power": "90 حصان",
+       "torque": "160 نيوتن·متر",
+       "accel": "12.2 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "6 يدوي / CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة عمودية 9.3 بوصة",
+       "boot": "391 لتر",
+       "fuel": "بنزين",
+       "id": "renault-clio-10-tce"
+      },
+      {
+       "name": "Megane 1.3 TCe",
+       "years": "2016 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.3 توربو",
+       "power": "140 حصان",
+       "torque": "260 نيوتن·متر",
+       "accel": "9.2 ثانية",
+       "top": "205 كم/س",
+       "gearbox": "7 سرعات EDC",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة عمودية 9.3 بوصة",
+       "boot": "384 لتر",
+       "fuel": "بنزين",
+       "id": "renault-megane-13-tce"
+      },
+      {
+       "name": "Zoe R135",
+       "years": "2019 – 2024",
+       "type": "هاتشباك",
+       "engine": "محرك كهربائي",
+       "power": "135 حصان",
+       "torque": "245 نيوتن·متر",
+       "accel": "9.5 ثانية",
+       "top": "140 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة عمودية 9.3 بوصة",
+       "boot": "338 لتر",
+       "fuel": "كهربائي",
+       "id": "renault-zoe-r135"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Duster 1.5 Blue dCi",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "1.5 ديزل توربو",
+       "power": "115 حصان",
+       "torque": "260 نيوتن·متر",
+       "accel": "10.6 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "6 يدوي",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "445 لتر",
+       "fuel": "ديزل",
+       "id": "renault-duster-15-blue-dci"
+      },
+      {
+       "name": "Captur 1.3 TCe",
+       "years": "2019 – الآن",
+       "type": "SUV",
+       "engine": "1.3 توربو",
+       "power": "155 حصان",
+       "torque": "270 نيوتن·متر",
+       "accel": "8.6 ثانية",
+       "top": "205 كم/س",
+       "gearbox": "7 سرعات EDC",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة عمودية 9.3 بوصة",
+       "boot": "404 لتر",
+       "fuel": "بنزين",
+       "id": "renault-captur-13-tce"
+      },
+      {
+       "name": "Koleos 2.0 dCi",
+       "years": "2016 – 2022",
+       "type": "SUV",
+       "engine": "2.0 ديزل توربو",
+       "power": "177 حصان",
+       "torque": "380 نيوتن·متر",
+       "accel": "9.5 ثانية",
+       "top": "202 كم/س",
+       "gearbox": "CVT",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة عمودية 8.7 بوصة",
+       "boot": "579 لتر",
+       "fuel": "ديزل",
+       "id": "renault-koleos-20-dci"
+      }
+     ]
+    },
+    {
+     "name": "فان",
+     "models": [
+      {
+       "name": "Express Van 1.5 dCi",
+       "years": "2021 – الآن",
+       "type": "فان",
+       "engine": "1.5 ديزل توربو",
+       "power": "95 حصان",
+       "torque": "230 نيوتن·متر",
+       "accel": "16.0 ثانية",
+       "top": "160 كم/س",
+       "gearbox": "5 يدوي",
+       "drive": "أمامي",
+       "seats": "2",
+       "screen": "شاشة 7 بوصة",
+       "boot": "— (فضاء تحميل)",
+       "fuel": "ديزل",
+       "id": "renault-express-van-15-dci"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dacia",
+   "name": "داسيا",
+   "country": "رومانيا",
+   "types": [
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "Logan 1.0 TCe",
+       "years": "2020 – الآن",
+       "type": "سيدان",
+       "engine": "1.0 توربو",
+       "power": "90 حصان",
+       "torque": "160 نيوتن·متر",
+       "accel": "11.6 ثانية",
+       "top": "180 كم/س",
+       "gearbox": "6 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "528 لتر",
+       "fuel": "بنزين",
+       "id": "dacia-logan-10-tce"
+      }
+     ]
+    },
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "Sandero 1.0 TCe",
+       "years": "2020 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.0 توربو",
+       "power": "90 حصان",
+       "torque": "160 نيوتن·متر",
+       "accel": "11.7 ثانية",
+       "top": "178 كم/س",
+       "gearbox": "6 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "328 لتر",
+       "fuel": "بنزين",
+       "id": "dacia-sandero-10-tce"
+      },
+      {
+       "name": "Spring Electric",
+       "years": "2021 – الآن",
+       "type": "هاتشباك",
+       "engine": "محرك كهربائي",
+       "power": "45 حصان",
+       "torque": "125 نيوتن·متر",
+       "accel": "19.1 ثانية",
+       "top": "125 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "أمامي",
+       "seats": "4",
+       "screen": "شاشة 7 بوصة",
+       "boot": "270 لتر",
+       "fuel": "كهربائي",
+       "id": "dacia-spring-electric"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Duster 1.6 SCe",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "1.6 بنزين",
+       "power": "115 حصان",
+       "torque": "156 نيوتن·متر",
+       "accel": "11.4 ثانية",
+       "top": "172 كم/س",
+       "gearbox": "5 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "445 لتر",
+       "fuel": "بنزين",
+       "id": "dacia-duster-16-sce"
+      },
+      {
+       "name": "Jogger 1.0 TCe",
+       "years": "2021 – الآن",
+       "type": "SUV",
+       "engine": "1.0 توربو",
+       "power": "110 حصان",
+       "torque": "200 نيوتن·متر",
+       "accel": "11.0 ثانية",
+       "top": "183 كم/س",
+       "gearbox": "6 يدوي",
+       "drive": "أمامي",
+       "seats": "5 / 7",
+       "screen": "شاشة 8 بوصة",
+       "boot": "213 لتر (7 مقاعد) / 708 لتر (5 مقاعد)",
+       "fuel": "بنزين",
+       "id": "dacia-jogger-10-tce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hyundai",
+   "name": "هيونداي",
+   "country": "كوريا الجنوبية",
+   "types": [
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "i10 1.2",
+       "years": "2019 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.2 بنزين",
+       "power": "84 حصان",
+       "torque": "118 نيوتن·متر",
+       "accel": "12.9 ثانية",
+       "top": "171 كم/س",
+       "gearbox": "5 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "252 لتر",
+       "fuel": "بنزين",
+       "id": "hyundai-i10-12"
+      },
+      {
+       "name": "i20 1.4",
+       "years": "2020 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.4 بنزين",
+       "power": "100 حصان",
+       "torque": "133 نيوتن·متر",
+       "accel": "12.1 ثانية",
+       "top": "185 كم/س",
+       "gearbox": "6 يدوي / CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "352 لتر",
+       "fuel": "بنزين",
+       "id": "hyundai-i20-14"
+      }
+     ]
+    },
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "Elantra 2.0",
+       "years": "2020 – الآن",
+       "type": "سيدان",
+       "engine": "2.0 بنزين",
+       "power": "159 حصان",
+       "torque": "191 نيوتن·متر",
+       "accel": "8.8 ثانية",
+       "top": "205 كم/س",
+       "gearbox": "CVT",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "474 لتر",
+       "fuel": "بنزين",
+       "id": "hyundai-elantra-20"
+      },
+      {
+       "name": "Accent 1.4",
+       "years": "2017 – الآن",
+       "type": "سيدان",
+       "engine": "1.4 بنزين",
+       "power": "100 حصان",
+       "torque": "132 نيوتن·متر",
+       "accel": "12.1 ثانية",
+       "top": "185 كم/س",
+       "gearbox": "6 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 7 بوصة",
+       "boot": "465 لتر",
+       "fuel": "بنزين",
+       "id": "hyundai-accent-14"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Tucson 2.0",
+       "years": "2020 – الآن",
+       "type": "SUV",
+       "engine": "2.0 بنزين",
+       "power": "156 حصان",
+       "torque": "192 نيوتن·متر",
+       "accel": "10.1 ثانية",
+       "top": "190 كم/س",
+       "gearbox": "6 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "620 لتر",
+       "fuel": "بنزين",
+       "id": "hyundai-tucson-20"
+      },
+      {
+       "name": "Santa Fe 2.5",
+       "years": "2020 – الآن",
+       "type": "SUV",
+       "engine": "2.5 بنزين",
+       "power": "180 حصان",
+       "torque": "232 نيوتن·متر",
+       "accel": "9.5 ثانية",
+       "top": "195 كم/س",
+       "gearbox": "8 سرعات أوتوماتيك",
+       "drive": "رباعي",
+       "seats": "7",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "571 لتر",
+       "fuel": "بنزين",
+       "id": "hyundai-santa-fe-25"
+      },
+      {
+       "name": "Kona Electric 64 kWh",
+       "years": "2018 – الآن",
+       "type": "SUV",
+       "engine": "محرك كهربائي",
+       "power": "204 حصان",
+       "torque": "395 نيوتن·متر",
+       "accel": "7.9 ثانية",
+       "top": "167 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "332 لتر",
+       "fuel": "كهربائي",
+       "id": "hyundai-kona-electric-64-kwh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kia",
+   "name": "كيا",
+   "country": "كوريا الجنوبية",
+   "types": [
+    {
+     "name": "هاتشباك",
+     "models": [
+      {
+       "name": "Picanto 1.0",
+       "years": "2017 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.0 بنزين",
+       "power": "67 حصان",
+       "torque": "96 نيوتن·متر",
+       "accel": "14.3 ثانية",
+       "top": "161 كم/س",
+       "gearbox": "5 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "255 لتر",
+       "fuel": "بنزين",
+       "id": "kia-picanto-10"
+      },
+      {
+       "name": "Rio 1.4",
+       "years": "2017 – الآن",
+       "type": "هاتشباك",
+       "engine": "1.4 بنزين",
+       "power": "100 حصان",
+       "torque": "133 نيوتن·متر",
+       "accel": "12.2 ثانية",
+       "top": "185 كم/س",
+       "gearbox": "6 يدوي",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 8 بوصة",
+       "boot": "325 لتر",
+       "fuel": "بنزين",
+       "id": "kia-rio-14"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Sportage 1.6 T-GDI",
+       "years": "2021 – الآن",
+       "type": "SUV",
+       "engine": "1.6 توربو",
+       "power": "180 حصان",
+       "torque": "265 نيوتن·متر",
+       "accel": "9.1 ثانية",
+       "top": "200 كم/س",
+       "gearbox": "7 سرعات DCT",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة منحنية 12.3 بوصة",
+       "boot": "587 لتر",
+       "fuel": "بنزين",
+       "id": "kia-sportage-16-t-gdi"
+      },
+      {
+       "name": "Sorento 2.5",
+       "years": "2020 – الآن",
+       "type": "SUV",
+       "engine": "2.5 بنزين",
+       "power": "180 حصان",
+       "torque": "232 نيوتن·متر",
+       "accel": "9.6 ثانية",
+       "top": "200 كم/س",
+       "gearbox": "8 سرعات DCT",
+       "drive": "رباعي",
+       "seats": "7",
+       "screen": "شاشة 12.3 بوصة",
+       "boot": "616 لتر",
+       "fuel": "بنزين",
+       "id": "kia-sorento-25"
+      },
+      {
+       "name": "EV6 77 kWh",
+       "years": "2021 – الآن",
+       "type": "SUV",
+       "engine": "محرك كهربائي واحد",
+       "power": "229 حصان",
+       "torque": "350 نيوتن·متر",
+       "accel": "7.3 ثانية",
+       "top": "185 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "خلفي",
+       "seats": "5",
+       "screen": "شاشة منحنية 12.3 بوصة",
+       "boot": "490 لتر",
+       "fuel": "كهربائي",
+       "id": "kia-ev6-77-kwh"
+      }
+     ]
+    },
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "K5 2.0",
+       "years": "2020 – الآن",
+       "type": "سيدان",
+       "engine": "2.0 بنزين",
+       "power": "150 حصان",
+       "torque": "192 نيوتن·متر",
+       "accel": "9.6 ثانية",
+       "top": "210 كم/س",
+       "gearbox": "6 سرعات أوتوماتيك",
+       "drive": "أمامي",
+       "seats": "5",
+       "screen": "شاشة 10.25 بوصة",
+       "boot": "510 لتر",
+       "fuel": "بنزين",
+       "id": "kia-k5-20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tesla",
+   "name": "تيسلا",
+   "country": "الولايات المتحدة",
+   "types": [
+    {
+     "name": "سيدان",
+     "models": [
+      {
+       "name": "Model 3 Long Range",
+       "years": "2017 – الآن",
+       "type": "سيدان",
+       "engine": "محركان كهربائيان",
+       "power": "440 حصان",
+       "torque": "493 نيوتن·متر",
+       "accel": "4.4 ثانية",
+       "top": "233 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة مركزية 15 بوصة",
+       "boot": "425 لتر",
+       "fuel": "كهربائي",
+       "id": "tesla-model-3-long-range"
+      },
+      {
+       "name": "Model S Plaid",
+       "years": "2021 – الآن",
+       "type": "سيدان",
+       "engine": "3 محركات كهربائية",
+       "power": "1020 حصان",
+       "torque": "1420 نيوتن·متر",
+       "accel": "2.1 ثانية",
+       "top": "322 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "رباعي",
+       "seats": "5",
+       "screen": "شاشة 17 بوصة + عدادات 12.3",
+       "boot": "793 لتر",
+       "fuel": "كهربائي",
+       "id": "tesla-model-s-plaid"
+      }
+     ]
+    },
+    {
+     "name": "SUV",
+     "models": [
+      {
+       "name": "Model Y Long Range",
+       "years": "2020 – الآن",
+       "type": "SUV",
+       "engine": "محركان كهربائيان",
+       "power": "384 حصان",
+       "torque": "510 نيوتن·متر",
+       "accel": "5.0 ثانية",
+       "top": "217 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "رباعي",
+       "seats": "5 / 7",
+       "screen": "شاشة مركزية 15 بوصة",
+       "boot": "854 لتر",
+       "fuel": "كهربائي",
+       "id": "tesla-model-y-long-range"
+      },
+      {
+       "name": "Model X",
+       "years": "2021 – الآن",
+       "type": "SUV",
+       "engine": "محركان كهربائيان",
+       "power": "670 حصان",
+       "torque": "850 نيوتن·متر",
+       "accel": "3.9 ثانية",
+       "top": "250 كم/س",
+       "gearbox": "ناقل بسرعة واحدة",
+       "drive": "رباعي",
+       "seats": "6 / 7",
+       "screen": "شاشة 17 بوصة + عدادات 12.3",
+       "boot": "745 لتر",
+       "fuel": "كهربائي",
+       "id": "tesla-model-x"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
