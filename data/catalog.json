@@ -25,7 +25,11 @@
        "screen": "عداد رقمي + شاشة ركاب 8.8 بوصة",
        "boot": "201 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "ferrari-296-gtb"
+       "id": "ferrari-296-gtb",
+       "img": "cars-catalog/ferrari-296-gtb.jpg",
+       "imgFile": "2022_Ferrari_296_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_%28cropped%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "SF90 Stradale",
@@ -42,7 +46,11 @@
        "screen": "شاشة منحنية 16 بوصة",
        "boot": "74 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "ferrari-sf90-stradale"
+       "id": "ferrari-sf90-stradale",
+       "img": "cars-catalog/ferrari-sf90-stradale.jpg",
+       "imgFile": "Red_2019_Ferrari_SF90_Stradale_(48264238897)_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Red_2019_Ferrari_SF90_Stradale_%2848264238897%29_%28cropped%29.jpg",
+       "imgLicense": "CC BY-SA 2.0"
       },
       {
        "name": "812 Superfast",
@@ -59,7 +67,11 @@
        "screen": "شاشة 8.4 بوصة",
        "boot": "320 لتر",
        "fuel": "بنزين",
-       "id": "ferrari-812-superfast"
+       "id": "ferrari-812-superfast",
+       "img": "cars-catalog/ferrari-812-superfast.jpg",
+       "imgFile": "2019_Ferrari_812_Superfast_S-A_6.5.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2019_Ferrari_812_Superfast_S-A_6.5.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "F8 Tributo",
@@ -76,7 +88,11 @@
        "screen": "شاشة ركاب 7 بوصة",
        "boot": "200 لتر",
        "fuel": "بنزين",
-       "id": "ferrari-f8-tributo"
+       "id": "ferrari-f8-tributo",
+       "img": "cars-catalog/ferrari-f8-tributo.jpg",
+       "imgFile": "2020_Ferrari_F8_Tributo_3.9.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_3.9.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "488 GTB",
@@ -93,7 +109,11 @@
        "screen": "شاشة 6.5 بوصة",
        "boot": "230 لتر",
        "fuel": "بنزين",
-       "id": "ferrari-488-gtb"
+       "id": "ferrari-488-gtb",
+       "img": "cars-catalog/ferrari-488-gtb.jpg",
+       "imgFile": "2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "LaFerrari",
@@ -110,7 +130,11 @@
        "screen": "عدادات رقمية بالكامل",
        "boot": "—",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "ferrari-laferrari"
+       "id": "ferrari-laferrari",
+       "img": "cars-catalog/ferrari-laferrari.jpg",
+       "imgFile": "LaFerrari_in_Beverly_Hills_(14563979888).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:LaFerrari_in_Beverly_Hills_%2814563979888%29.jpg",
+       "imgLicense": "CC BY 2.0"
       }
      ]
     },
@@ -132,7 +156,11 @@
        "screen": "شاشة مركزية 8.4 بوصة + عدادات 16 بوصة",
        "boot": "272 لتر",
        "fuel": "بنزين",
-       "id": "ferrari-roma"
+       "id": "ferrari-roma",
+       "img": "cars-catalog/ferrari-roma.jpg",
+       "imgFile": "2021_Ferrari_Roma_in_Rosso_Fiorano,_front_right.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2021_Ferrari_Roma_in_Rosso_Fiorano%2C_front_right.jpg",
+       "imgLicense": "CC BY-SA 3.0"
       },
       {
        "name": "Portofino M",
@@ -166,7 +194,11 @@
        "screen": "شاشة 10.25 بوصة + شاشة ركاب",
        "boot": "270 لتر",
        "fuel": "بنزين",
-       "id": "ferrari-12cilindri"
+       "id": "ferrari-12cilindri",
+       "img": "cars-catalog/ferrari-12cilindri.jpg",
+       "imgFile": "2025_Ferrari_12Cilindri_in_Rosso_Imola,_front_left.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_12Cilindri_in_Rosso_Imola%2C_front_left.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -188,7 +220,11 @@
        "screen": "شاشة ركاب 10.25 بوصة",
        "boot": "473 لتر",
        "fuel": "بنزين",
-       "id": "ferrari-purosangue"
+       "id": "ferrari-purosangue",
+       "img": "cars-catalog/ferrari-purosangue.jpg",
+       "imgFile": "Ferrari_Purosangue_DSC_7008.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_DSC_7008.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -217,7 +253,11 @@
        "screen": "شاشة 8.4 بوصة + عدادات 12.3 + شاشة ركاب 9.1",
        "boot": "155 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "lamborghini-revuelto"
+       "id": "lamborghini-revuelto",
+       "img": "cars-catalog/lamborghini-revuelto.jpg",
+       "imgFile": "Lamborghini_Revuelto_DSC_6985_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6985_%28cropped%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Huracán EVO",
@@ -234,7 +274,11 @@
        "screen": "شاشة 8.4 بوصة",
        "boot": "100 لتر",
        "fuel": "بنزين",
-       "id": "lamborghini-huracán-evo"
+       "id": "lamborghini-huracán-evo",
+       "img": "cars-catalog/lamborghini-huracán-evo.jpg",
+       "imgFile": "2017_Lamborghini_Huracan_LP610.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Aventador SVJ",
@@ -251,7 +295,11 @@
        "screen": "عدادات رقمية TFT",
        "boot": "110 لتر",
        "fuel": "بنزين",
-       "id": "lamborghini-aventador-svj"
+       "id": "lamborghini-aventador-svj",
+       "img": "cars-catalog/lamborghini-aventador-svj.jpg",
+       "imgFile": "Lamborghini_Aventador_S_(44554).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_%2844554%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Gallardo LP560-4",
@@ -268,7 +316,11 @@
        "screen": "شاشة صغيرة + عدادات تقليدية",
        "boot": "110 لتر",
        "fuel": "بنزين",
-       "id": "lamborghini-gallardo-lp560-4"
+       "id": "lamborghini-gallardo-lp560-4",
+       "img": "cars-catalog/lamborghini-gallardo-lp560-4.jpg",
+       "imgFile": "Lamborghini_Superleggera-20180708.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Lamborghini_Superleggera-20180708.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -290,7 +342,11 @@
        "screen": "شاشة 10.1 بوصة + شاشة سفلية 8.6 + عدادات 12.3",
        "boot": "616 لتر",
        "fuel": "بنزين",
-       "id": "lamborghini-urus"
+       "id": "lamborghini-urus",
+       "img": "cars-catalog/lamborghini-urus.jpg",
+       "imgFile": "Lamborghini_Urus_SE_DSC_8524.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -319,7 +375,11 @@
        "screen": "شاشة 10.9 بوصة",
        "boot": "132 لتر (أمامي)",
        "fuel": "بنزين",
-       "id": "porsche-911-carrera-s-992"
+       "id": "porsche-911-carrera-s-992",
+       "img": "cars-catalog/porsche-911-carrera-s-992.jpg",
+       "imgFile": "Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "911 Turbo S (992)",
@@ -336,7 +396,11 @@
        "screen": "شاشة 10.9 بوصة",
        "boot": "128 لتر (أمامي)",
        "fuel": "بنزين",
-       "id": "porsche-911-turbo-s-992"
+       "id": "porsche-911-turbo-s-992",
+       "img": "cars-catalog/porsche-911-turbo-s-992.jpg",
+       "imgFile": "Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "911 GT3 (992)",
@@ -353,7 +417,11 @@
        "screen": "شاشة 10.9 بوصة",
        "boot": "132 لتر (أمامي)",
        "fuel": "بنزين",
-       "id": "porsche-911-gt3-992"
+       "id": "porsche-911-gt3-992",
+       "img": "cars-catalog/porsche-911-gt3-992.jpg",
+       "imgFile": "Porsche_992_GT3_1X7A0323.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_1X7A0323.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -375,7 +443,11 @@
        "screen": "شاشة 7 بوصة",
        "boot": "150 + 150 لتر",
        "fuel": "بنزين",
-       "id": "porsche-718-cayman"
+       "id": "porsche-718-cayman",
+       "img": "cars-catalog/porsche-718-cayman.jpg",
+       "imgFile": "Porsche_718RSK_Spyder,_front_right,_Stratford.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Porsche_718RSK_Spyder%2C_front_right%2C_Stratford.jpg",
+       "imgLicense": "CC BY-SA 3.0"
       }
      ]
     },
@@ -397,7 +469,11 @@
        "screen": "شاشة منحنية 16.8 + شاشة 10.9",
        "boot": "407 لتر",
        "fuel": "كهربائي",
-       "id": "porsche-taycan-turbo-s"
+       "id": "porsche-taycan-turbo-s",
+       "img": "cars-catalog/porsche-taycan-turbo-s.jpg",
+       "imgFile": "2020_Porsche_Taycan_4S_79kWh_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Panamera 4S",
@@ -414,7 +490,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "495 لتر",
        "fuel": "بنزين",
-       "id": "porsche-panamera-4s"
+       "id": "porsche-panamera-4s",
+       "img": "cars-catalog/porsche-panamera-4s.jpg",
+       "imgFile": "Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -436,7 +516,11 @@
        "screen": "شاشة 10.9 بوصة",
        "boot": "500 لتر",
        "fuel": "بنزين",
-       "id": "porsche-macan-s"
+       "id": "porsche-macan-s",
+       "img": "cars-catalog/porsche-macan-s.jpg",
+       "imgFile": "Porsche_Macan_4_IMG_2153.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2153.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Cayenne S",
@@ -453,7 +537,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "772 لتر",
        "fuel": "بنزين",
-       "id": "porsche-cayenne-s"
+       "id": "porsche-cayenne-s",
+       "img": "cars-catalog/porsche-cayenne-s.jpg",
+       "imgFile": "Porsche_Cayenne_(III,_Facelift)_–_f_01012025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     }
@@ -482,7 +570,11 @@
        "screen": "شاشة منحنية 14.9 + عدادات 12.3",
        "boot": "480 لتر",
        "fuel": "بنزين",
-       "id": "bmw-m3-competition"
+       "id": "bmw-m3-competition",
+       "img": "cars-catalog/bmw-m3-competition.jpg",
+       "imgFile": "BMW_M3_Competition_(G80)_IMG_4041.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_%28G80%29_IMG_4041.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "M5 Competition (F90)",
@@ -499,7 +591,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "530 لتر",
        "fuel": "بنزين",
-       "id": "bmw-m5-competition-f90"
+       "id": "bmw-m5-competition-f90",
+       "img": "cars-catalog/bmw-m5-competition-f90.jpg",
+       "imgFile": "BMW_M5_(G90)_IMG_3266.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:BMW_M5_%28G90%29_IMG_3266.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "320i (G20)",
@@ -516,7 +612,11 @@
        "screen": "شاشة 10.25 / 12.3 بوصة",
        "boot": "480 لتر",
        "fuel": "بنزين",
-       "id": "bmw-320i-g20"
+       "id": "bmw-320i-g20",
+       "img": "cars-catalog/bmw-320i-g20.jpg",
+       "imgFile": "BMW_G20_(2022)_IMG_7316_(2).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:BMW_G20_%282022%29_IMG_7316_%282%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "520d (G30)",
@@ -533,7 +633,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "530 لتر",
        "fuel": "ديزل",
-       "id": "bmw-520d-g30"
+       "id": "bmw-520d-g30",
+       "img": "cars-catalog/bmw-520d-g30.jpg",
+       "imgFile": "BMW_G60_520i_1X7A2443.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "i4 eDrive40",
@@ -550,7 +654,11 @@
        "screen": "شاشة منحنية 14.9 بوصة",
        "boot": "470 لتر",
        "fuel": "كهربائي",
-       "id": "bmw-i4-edrive40"
+       "id": "bmw-i4-edrive40",
+       "img": "cars-catalog/bmw-i4-edrive40.jpg",
+       "imgFile": "BMW_i4_IMG_6695.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -572,7 +680,11 @@
        "screen": "شاشة منحنية 14.9 + عدادات 12.3",
        "boot": "440 لتر",
        "fuel": "بنزين",
-       "id": "bmw-m4-competition"
+       "id": "bmw-m4-competition",
+       "img": "cars-catalog/bmw-m4-competition.jpg",
+       "imgFile": "2021_BMW_M4_Competition_Automatic_3.0_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -594,7 +706,11 @@
        "screen": "شاشة 12.3 بوصة + عدادات 12.3",
        "boot": "645 لتر",
        "fuel": "بنزين",
-       "id": "bmw-x5-xdrive40i"
+       "id": "bmw-x5-xdrive40i",
+       "img": "cars-catalog/bmw-x5-xdrive40i.jpg",
+       "imgFile": "2019_BMW_X5_M50d_Automatic_3.0.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2019_BMW_X5_M50d_Automatic_3.0.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "iX xDrive50",
@@ -611,7 +727,11 @@
        "screen": "شاشة منحنية 14.9 بوصة",
        "boot": "500 لتر",
        "fuel": "كهربائي",
-       "id": "bmw-ix-xdrive50"
+       "id": "bmw-ix-xdrive50",
+       "img": "cars-catalog/bmw-ix-xdrive50.jpg",
+       "imgFile": "BMW_iX3_50_xDrive_M_Sportpaket_Pro_(NA5)_–_f_17052026.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_M_Sportpaket_Pro_%28NA5%29_%E2%80%93_f_17052026.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     }
@@ -640,7 +760,11 @@
        "screen": "شاشة عمودية 11.9 بوصة",
        "boot": "455 لتر",
        "fuel": "بنزين",
-       "id": "mercedes-c200-w206"
+       "id": "mercedes-c200-w206",
+       "img": "cars-catalog/mercedes-c200-w206.jpg",
+       "imgFile": "Mercedes-Benz_W206_IMG_6380.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "E300 (W213)",
@@ -657,7 +781,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "540 لتر",
        "fuel": "بنزين",
-       "id": "mercedes-e300-w213"
+       "id": "mercedes-e300-w213",
+       "img": "cars-catalog/mercedes-e300-w213.jpg",
+       "imgFile": "Mercedes-Benz_W214_1X7A1841.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "S500 4MATIC (W223)",
@@ -674,7 +802,11 @@
        "screen": "شاشة عمودية 12.8 + عدادات 12.3",
        "boot": "550 لتر",
        "fuel": "بنزين",
-       "id": "mercedes-s500-4matic-w223"
+       "id": "mercedes-s500-4matic-w223",
+       "img": "cars-catalog/mercedes-s500-4matic-w223.jpg",
+       "imgFile": "2026_Mercedes-Benz_V223_IMG_7632.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_V223_IMG_7632.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "AMG GT 63 S 4-door",
@@ -691,7 +823,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "456 لتر",
        "fuel": "بنزين",
-       "id": "mercedes-amg-gt-63-s-4-door"
+       "id": "mercedes-amg-gt-63-s-4-door",
+       "img": "cars-catalog/mercedes-amg-gt-63-s-4-door.jpg",
+       "imgFile": "Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "EQE 350+",
@@ -730,7 +866,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "667 لتر",
        "fuel": "بنزين",
-       "id": "mercedes-g63-amg"
+       "id": "mercedes-g63-amg",
+       "img": "cars-catalog/mercedes-g63-amg.jpg",
+       "imgFile": "Mercedes-Benz_W463_G_350_BlueTEC_01_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W463_G_350_BlueTEC_01_%28cropped%29.jpg",
+       "imgLicense": "CC BY 4.0"
       },
       {
        "name": "GLE 450 4MATIC",
@@ -747,7 +887,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "630 لتر",
        "fuel": "بنزين",
-       "id": "mercedes-gle-450-4matic"
+       "id": "mercedes-gle-450-4matic",
+       "img": "cars-catalog/mercedes-gle-450-4matic.jpg",
+       "imgFile": "Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_(V_167)_–_f_18042021.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_%28V_167%29_%E2%80%93_f_18042021.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     },
@@ -769,7 +913,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "370 لتر",
        "fuel": "بنزين",
-       "id": "mercedes-a200-w177"
+       "id": "mercedes-a200-w177",
+       "img": "cars-catalog/mercedes-a200-w177.jpg",
+       "imgFile": "2018_Mercedes-Benz_A200_AMG_Line_Premium_Automatic_1.3_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_A200_AMG_Line_Premium_Automatic_1.3_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -798,7 +946,11 @@
        "screen": "شاشة 10.1 بوصة",
        "boot": "380 لتر",
        "fuel": "بنزين",
-       "id": "audi-a3-sportback-35-tfsi"
+       "id": "audi-a3-sportback-35-tfsi",
+       "img": "cars-catalog/audi-a3-sportback-35-tfsi.jpg",
+       "imgFile": "Audi_A3_8Y_Sedan_IMG_5936.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Audi_A3_8Y_Sedan_IMG_5936.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -820,7 +972,11 @@
        "screen": "شاشة 10.1 بوصة",
        "boot": "460 لتر",
        "fuel": "بنزين",
-       "id": "audi-a4-40-tfsi"
+       "id": "audi-a4-40-tfsi",
+       "img": "cars-catalog/audi-a4-40-tfsi.jpg",
+       "imgFile": "Audi_A4_B9_sedans_(FL)_1X7A2441.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_%28FL%29_1X7A2441.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "A6 45 TFSI",
@@ -837,7 +993,11 @@
        "screen": "شاشة 10.1 + شاشة سفلية 8.6",
        "boot": "530 لتر",
        "fuel": "بنزين",
-       "id": "audi-a6-45-tfsi"
+       "id": "audi-a6-45-tfsi",
+       "img": "cars-catalog/audi-a6-45-tfsi.jpg",
+       "imgFile": "Audi_A6_C9_IAA_2025_DSC_1920.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "RS6 Avant",
@@ -854,7 +1014,11 @@
        "screen": "شاشة 10.1 بوصة",
        "boot": "565 لتر",
        "fuel": "بنزين",
-       "id": "audi-rs6-avant"
+       "id": "audi-rs6-avant",
+       "img": "cars-catalog/audi-rs6-avant.jpg",
+       "imgFile": "2021_Audi_RS6_Avant_in_Nardo_Gray,_front_right.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2021_Audi_RS6_Avant_in_Nardo_Gray%2C_front_right.jpg",
+       "imgLicense": "CC BY-SA 3.0"
       },
       {
        "name": "e-tron GT quattro",
@@ -871,7 +1035,11 @@
        "screen": "شاشة 10.1 + عدادات 12.3",
        "boot": "405 لتر",
        "fuel": "كهربائي",
-       "id": "audi-e-tron-gt-quattro"
+       "id": "audi-e-tron-gt-quattro",
+       "img": "cars-catalog/audi-e-tron-gt-quattro.jpg",
+       "imgFile": "Audi_e-tron_GT_IMG_5689.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Audi_e-tron_GT_IMG_5689.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -893,7 +1061,11 @@
        "screen": "شاشة 10.1 بوصة",
        "boot": "520 لتر",
        "fuel": "بنزين",
-       "id": "audi-q5-45-tfsi"
+       "id": "audi-q5-45-tfsi",
+       "img": "cars-catalog/audi-q5-45-tfsi.jpg",
+       "imgFile": "Audi_Q5_2.0_TDI_quattro_S_line_(GU)_–_f_13102025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Audi_Q5_2.0_TDI_quattro_S_line_%28GU%29_%E2%80%93_f_13102025.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       },
       {
        "name": "Q7 55 TFSI",
@@ -910,7 +1082,11 @@
        "screen": "شاشة علوية 10.1 + سفلية 8.6",
        "boot": "740 لتر",
        "fuel": "بنزين",
-       "id": "audi-q7-55-tfsi"
+       "id": "audi-q7-55-tfsi",
+       "img": "cars-catalog/audi-q7-55-tfsi.jpg",
+       "imgFile": "Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -932,7 +1108,11 @@
        "screen": "عدادات رقمية 12.3",
        "boot": "112 لتر",
        "fuel": "بنزين",
-       "id": "audi-r8-v10-performance"
+       "id": "audi-r8-v10-performance",
+       "img": "cars-catalog/audi-r8-v10-performance.jpg",
+       "imgFile": "2018_Audi_R8_Coupe_V10_plus_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2018_Audi_R8_Coupe_V10_plus_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -961,7 +1141,11 @@
        "screen": "شاشة 8 / 10.5 بوصة",
        "boot": "471 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "toyota-corolla-18-hybrid"
+       "id": "toyota-corolla-18-hybrid",
+       "img": "cars-catalog/toyota-corolla-18-hybrid.jpg",
+       "imgFile": "Toyota_Corolla_Hybrid_(E210)_IMG_4338.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_%28E210%29_IMG_4338.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Camry 2.5 Hybrid",
@@ -978,7 +1162,11 @@
        "screen": "شاشة 9 بوصة",
        "boot": "428 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "toyota-camry-25-hybrid"
+       "id": "toyota-camry-25-hybrid",
+       "img": "cars-catalog/toyota-camry-25-hybrid.jpg",
+       "imgFile": "2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_%28ASV70R%29_Ascent_sedan_%282018-08-27%29_01.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1000,7 +1188,11 @@
        "screen": "شاشة 10.5 بوصة",
        "boot": "580 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "toyota-rav4-25-hybrid-awd"
+       "id": "toyota-rav4-25-hybrid-awd",
+       "img": "cars-catalog/toyota-rav4-25-hybrid-awd.jpg",
+       "imgFile": "2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof%2C_front_left.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Land Cruiser 300",
@@ -1017,7 +1209,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "1131 لتر",
        "fuel": "بنزين",
-       "id": "toyota-land-cruiser-300"
+       "id": "toyota-land-cruiser-300",
+       "img": "cars-catalog/toyota-land-cruiser-300.jpg",
+       "imgFile": "2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_3.4_ZX_%28Colombia%29_front_view_04.png",
+       "imgLicense": "CC BY 3.0"
       }
      ]
     },
@@ -1039,7 +1235,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "— (صندوق مفتوح)",
        "fuel": "ديزل",
-       "id": "toyota-hilux-28-d-4d"
+       "id": "toyota-hilux-28-d-4d",
+       "img": "cars-catalog/toyota-hilux-28-d-4d.jpg",
+       "imgFile": "2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1061,7 +1261,11 @@
        "screen": "شاشة 9 بوصة",
        "boot": "286 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "toyota-yaris-15-hybrid"
+       "id": "toyota-yaris-15-hybrid",
+       "img": "cars-catalog/toyota-yaris-15-hybrid.jpg",
+       "imgFile": "2020_Toyota_Yaris_Design_HEV_CVT_1.5_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Yaris_Design_HEV_CVT_1.5_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Prius 1.8 Hybrid",
@@ -1078,7 +1282,11 @@
        "screen": "شاشة 7 بوصة",
        "boot": "502 لتر",
        "fuel": "هايبرد (بنزين + كهرباء)",
-       "id": "toyota-prius-18-hybrid"
+       "id": "toyota-prius-18-hybrid",
+       "img": "cars-catalog/toyota-prius-18-hybrid.jpg",
+       "imgFile": "Toyota_Prius_2.0_HEV_Limited_(V)_–_f_18112022.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_%28V%29_%E2%80%93_f_18112022.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     },
@@ -1100,7 +1308,11 @@
        "screen": "شاشة 8.8 بوصة",
        "boot": "290 لتر",
        "fuel": "بنزين",
-       "id": "toyota-gr-supra-30"
+       "id": "toyota-gr-supra-30",
+       "img": "cars-catalog/toyota-gr-supra-30.jpg",
+       "imgFile": "2020_Toyota_GR_Supra_(United_States).png",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_%28United_States%29.png",
+       "imgLicense": "CC BY 3.0"
       }
      ]
     }
@@ -1129,7 +1341,11 @@
        "screen": "شاشة 7 بوصة",
        "boot": "490 لتر",
        "fuel": "بنزين",
-       "id": "nissan-sunny-16"
+       "id": "nissan-sunny-16",
+       "img": "cars-catalog/nissan-sunny-16.jpg",
+       "imgFile": "NISSAN_Sunny_B13.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:NISSAN_Sunny_B13.jpg",
+       "imgLicense": "Public domain"
       },
       {
        "name": "Altima 2.5",
@@ -1146,7 +1362,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "436 لتر",
        "fuel": "بنزين",
-       "id": "nissan-altima-25"
+       "id": "nissan-altima-25",
+       "img": "cars-catalog/nissan-altima-25.jpg",
+       "imgFile": "2024_Nissan_Altima_SR,_front_left,_05-05-2025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Altima_SR%2C_front_left%2C_05-05-2025.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1168,7 +1388,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "585 لتر",
        "fuel": "بنزين",
-       "id": "nissan-x-trail-25"
+       "id": "nissan-x-trail-25",
+       "img": "cars-catalog/nissan-x-trail-25.jpg",
+       "imgFile": "2023_Nissan_X-Trail_Ti_front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Ti_front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Patrol 5.6 V8",
@@ -1185,7 +1409,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "550 لتر",
        "fuel": "بنزين",
-       "id": "nissan-patrol-56-v8"
+       "id": "nissan-patrol-56-v8",
+       "img": "cars-catalog/nissan-patrol-56-v8.jpg",
+       "imgFile": "2016_Nissan_Patrol_(Y62)_Ti-L_wagon_(2018-09-17)_01.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2016_Nissan_Patrol_%28Y62%29_Ti-L_wagon_%282018-09-17%29_01.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Juke 1.0 DIG-T",
@@ -1202,7 +1430,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "422 لتر",
        "fuel": "بنزين",
-       "id": "nissan-juke-10-dig-t"
+       "id": "nissan-juke-10-dig-t",
+       "img": "cars-catalog/nissan-juke-10-dig-t.jpg",
+       "imgFile": "Nissan_Juke_(F16)_IMG_4903.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Nissan_Juke_%28F16%29_IMG_4903.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1224,7 +1456,11 @@
        "screen": "شاشة 8 بوصة + عدادات رقمية",
        "boot": "315 لتر",
        "fuel": "بنزين",
-       "id": "nissan-gt-r-r35"
+       "id": "nissan-gt-r-r35",
+       "img": "cars-catalog/nissan-gt-r-r35.jpg",
+       "imgFile": "2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_%28R35%29_coupe_01.jpg",
+       "imgLicense": "Public domain"
       }
      ]
     },
@@ -1246,7 +1482,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "— (صندوق مفتوح)",
        "fuel": "ديزل",
-       "id": "nissan-navara-25-dci"
+       "id": "nissan-navara-25-dci",
+       "img": "cars-catalog/nissan-navara-25-dci.jpg",
+       "imgFile": "Nissan_Navara_D23_FL_2.5_VL_Calibre_4x2_Lunar_Metallic_Gray_diplomatic.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Nissan_Navara_D23_FL_2.5_VL_Calibre_4x2_Lunar_Metallic_Gray_diplomatic.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -1275,7 +1515,11 @@
        "screen": "شاشة 10 بوصة",
        "boot": "374 لتر",
        "fuel": "بنزين",
-       "id": "volkswagen-golf-gti-mk8"
+       "id": "volkswagen-golf-gti-mk8",
+       "img": "cars-catalog/volkswagen-golf-gti-mk8.jpg",
+       "imgFile": "2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Golf R (Mk8)",
@@ -1292,7 +1536,11 @@
        "screen": "شاشة 10 بوصة",
        "boot": "374 لتر",
        "fuel": "بنزين",
-       "id": "volkswagen-golf-r-mk8"
+       "id": "volkswagen-golf-r-mk8",
+       "img": "cars-catalog/volkswagen-golf-r-mk8.jpg",
+       "imgFile": "2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Polo 1.0 TSI",
@@ -1309,7 +1557,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "351 لتر",
        "fuel": "بنزين",
-       "id": "volkswagen-polo-10-tsi"
+       "id": "volkswagen-polo-10-tsi",
+       "img": "cars-catalog/volkswagen-polo-10-tsi.jpg",
+       "imgFile": "VW_Polo_beats_(VI)_–_f_03032019.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:VW_Polo_beats_%28VI%29_%E2%80%93_f_03032019.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     },
@@ -1331,7 +1583,11 @@
        "screen": "شاشة 9.2 بوصة",
        "boot": "586 لتر",
        "fuel": "ديزل",
-       "id": "volkswagen-passat-20-tdi"
+       "id": "volkswagen-passat-20-tdi",
+       "img": "cars-catalog/volkswagen-passat-20-tdi.jpg",
+       "imgFile": "VW_Passat_Variant_Elegance_(B9)_–_f_18052025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_%28B9%29_%E2%80%93_f_18052025.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     },
@@ -1353,7 +1609,11 @@
        "screen": "شاشة 9.2 بوصة",
        "boot": "615 لتر",
        "fuel": "بنزين",
-       "id": "volkswagen-tiguan-20-tsi"
+       "id": "volkswagen-tiguan-20-tsi",
+       "img": "cars-catalog/volkswagen-tiguan-20-tsi.jpg",
+       "imgFile": "Volkswagen_Tiguan_III_IMG_8823_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8823_%28cropped%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Touareg 3.0 V6 TDI",
@@ -1370,7 +1630,11 @@
        "screen": "شاشة 15 بوصة",
        "boot": "810 لتر",
        "fuel": "ديزل",
-       "id": "volkswagen-touareg-30-v6-tdi"
+       "id": "volkswagen-touareg-30-v6-tdi",
+       "img": "cars-catalog/volkswagen-touareg-30-v6-tdi.jpg",
+       "imgFile": "Volkswagen_Touareg_(2023)_IMG_2080.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_%282023%29_IMG_2080.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "ID.4 Pro",
@@ -1387,7 +1651,11 @@
        "screen": "شاشة 12 بوصة",
        "boot": "543 لتر",
        "fuel": "كهربائي",
-       "id": "volkswagen-id4-pro"
+       "id": "volkswagen-id4-pro",
+       "img": "cars-catalog/volkswagen-id4-pro.jpg",
+       "imgFile": "2025_Volkswagen_ID4_Pro_Redspot_front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2025_Volkswagen_ID4_Pro_Redspot_front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1409,7 +1677,11 @@
        "screen": "شاشة عمودية 12 بوصة",
        "boot": "— (صندوق مفتوح)",
        "fuel": "ديزل",
-       "id": "volkswagen-amarok-30-v6-tdi"
+       "id": "volkswagen-amarok-30-v6-tdi",
+       "img": "cars-catalog/volkswagen-amarok-30-v6-tdi.jpg",
+       "imgFile": "VW_Amarok_3.0_TDI_4Motion_Style_(II)_–_f_05072025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:VW_Amarok_3.0_TDI_4Motion_Style_%28II%29_%E2%80%93_f_05072025.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     }
@@ -1438,7 +1710,11 @@
        "screen": "شاشة عمودية 9.3 بوصة",
        "boot": "391 لتر",
        "fuel": "بنزين",
-       "id": "renault-clio-10-tce"
+       "id": "renault-clio-10-tce",
+       "img": "cars-catalog/renault-clio-10-tce.jpg",
+       "imgFile": "Renault_Clio_(V,_Facelift)_–_f_02092025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Renault_Clio_%28V%2C_Facelift%29_%E2%80%93_f_02092025.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       },
       {
        "name": "Megane 1.3 TCe",
@@ -1455,7 +1731,11 @@
        "screen": "شاشة عمودية 9.3 بوصة",
        "boot": "384 لتر",
        "fuel": "بنزين",
-       "id": "renault-megane-13-tce"
+       "id": "renault-megane-13-tce",
+       "img": "cars-catalog/renault-megane-13-tce.jpg",
+       "imgFile": "2017_Renault_Megane_Dynamique_S_NAV_DC_1.5_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2017_Renault_Megane_Dynamique_S_NAV_DC_1.5_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Zoe R135",
@@ -1472,7 +1752,11 @@
        "screen": "شاشة عمودية 9.3 بوصة",
        "boot": "338 لتر",
        "fuel": "كهربائي",
-       "id": "renault-zoe-r135"
+       "id": "renault-zoe-r135",
+       "img": "cars-catalog/renault-zoe-r135.jpg",
+       "imgFile": "Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_–_f_22112020.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_%28Facelift%29_%E2%80%93_f_22112020.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     },
@@ -1494,7 +1778,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "445 لتر",
        "fuel": "ديزل",
-       "id": "renault-duster-15-blue-dci"
+       "id": "renault-duster-15-blue-dci",
+       "img": "cars-catalog/renault-duster-15-blue-dci.jpg",
+       "imgFile": "Dacia_Duster_TCe_130_Extreme_(III)_–_f_13102024.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       },
       {
        "name": "Captur 1.3 TCe",
@@ -1511,7 +1799,11 @@
        "screen": "شاشة عمودية 9.3 بوصة",
        "boot": "404 لتر",
        "fuel": "بنزين",
-       "id": "renault-captur-13-tce"
+       "id": "renault-captur-13-tce",
+       "img": "cars-catalog/renault-captur-13-tce.jpg",
+       "imgFile": "2024_Renault_Captur_II_Automesse_Ludwigsburg_2024_IMG_1506.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2024_Renault_Captur_II_Automesse_Ludwigsburg_2024_IMG_1506.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Koleos 2.0 dCi",
@@ -1528,7 +1820,11 @@
        "screen": "شاشة عمودية 8.7 بوصة",
        "boot": "579 لتر",
        "fuel": "ديزل",
-       "id": "renault-koleos-20-dci"
+       "id": "renault-koleos-20-dci",
+       "img": "cars-catalog/renault-koleos-20-dci.jpg",
+       "imgFile": "2018_Renault_Koleos_Initiale_Paris_DCi_4X4_2.0_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2018_Renault_Koleos_Initiale_Paris_DCi_4X4_2.0_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1579,7 +1875,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "528 لتر",
        "fuel": "بنزين",
-       "id": "dacia-logan-10-tce"
+       "id": "dacia-logan-10-tce",
+       "img": "cars-catalog/dacia-logan-10-tce.jpg",
+       "imgFile": "Dacia_Logan_2023_Front_2_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_Front_2_%28cropped%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1601,7 +1901,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "328 لتر",
        "fuel": "بنزين",
-       "id": "dacia-sandero-10-tce"
+       "id": "dacia-sandero-10-tce",
+       "img": "cars-catalog/dacia-sandero-10-tce.jpg",
+       "imgFile": "2023_Dacia_Sandero_III_DSC_6012.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2023_Dacia_Sandero_III_DSC_6012.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Spring Electric",
@@ -1618,7 +1922,11 @@
        "screen": "شاشة 7 بوصة",
        "boot": "270 لتر",
        "fuel": "كهربائي",
-       "id": "dacia-spring-electric"
+       "id": "dacia-spring-electric",
+       "img": "cars-catalog/dacia-spring-electric.jpg",
+       "imgFile": "2023_Dacia_Spring_1X7A6327_(2).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2023_Dacia_Spring_1X7A6327_%282%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1640,7 +1948,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "445 لتر",
        "fuel": "بنزين",
-       "id": "dacia-duster-16-sce"
+       "id": "dacia-duster-16-sce",
+       "img": "cars-catalog/dacia-duster-16-sce.jpg",
+       "imgFile": "Dacia_Duster_TCe_130_Extreme_(III)_–_f_13102024.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       },
       {
        "name": "Jogger 1.0 TCe",
@@ -1657,7 +1969,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "213 لتر (7 مقاعد) / 708 لتر (5 مقاعد)",
        "fuel": "بنزين",
-       "id": "dacia-jogger-10-tce"
+       "id": "dacia-jogger-10-tce",
+       "img": "cars-catalog/dacia-jogger-10-tce.jpg",
+       "imgFile": "2023_Dacia_Jogger_DSC_7288.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2023_Dacia_Jogger_DSC_7288.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -1686,7 +2002,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "252 لتر",
        "fuel": "بنزين",
-       "id": "hyundai-i10-12"
+       "id": "hyundai-i10-12",
+       "img": "cars-catalog/hyundai-i10-12.jpg",
+       "imgFile": "Hyundai_i10_1.0_Intro_(III)_–_f_03012021.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Hyundai_i10_1.0_Intro_%28III%29_%E2%80%93_f_03012021.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       },
       {
        "name": "i20 1.4",
@@ -1703,7 +2023,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "352 لتر",
        "fuel": "بنزين",
-       "id": "hyundai-i20-14"
+       "id": "hyundai-i20-14",
+       "img": "cars-catalog/hyundai-i20-14.jpg",
+       "imgFile": "Hyundai_i20_(III,_Facelift)_–_f_11102025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Hyundai_i20_%28III%2C_Facelift%29_%E2%80%93_f_11102025.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       }
      ]
     },
@@ -1725,7 +2049,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "474 لتر",
        "fuel": "بنزين",
-       "id": "hyundai-elantra-20"
+       "id": "hyundai-elantra-20",
+       "img": "cars-catalog/hyundai-elantra-20.jpg",
+       "imgFile": "2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver%2C_front_left%2C_04-04-2026.jpg",
+       "imgLicense": "CC0"
       },
       {
        "name": "Accent 1.4",
@@ -1742,7 +2070,11 @@
        "screen": "شاشة 7 بوصة",
        "boot": "465 لتر",
        "fuel": "بنزين",
-       "id": "hyundai-accent-14"
+       "id": "hyundai-accent-14",
+       "img": "cars-catalog/hyundai-accent-14.jpg",
+       "imgFile": "2019_Hyundai_Accent_1.6L,_front_10.8.19.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Accent_1.6L%2C_front_10.8.19.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1764,7 +2096,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "620 لتر",
        "fuel": "بنزين",
-       "id": "hyundai-tucson-20"
+       "id": "hyundai-tucson-20",
+       "img": "cars-catalog/hyundai-tucson-20.jpg",
+       "imgFile": "Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_(IV)_–_f_05072025.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_%28IV%29_%E2%80%93_f_05072025.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       },
       {
        "name": "Santa Fe 2.5",
@@ -1781,7 +2117,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "571 لتر",
        "fuel": "بنزين",
-       "id": "hyundai-santa-fe-25"
+       "id": "hyundai-santa-fe-25",
+       "img": "cars-catalog/hyundai-santa-fe-25.jpg",
+       "imgFile": "2024_Hyundai_Santa_Fe_Luxury_AWD_in_Hampton_Grey,_front_left,_2024-06-30.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_Luxury_AWD_in_Hampton_Grey%2C_front_left%2C_2024-06-30.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Kona Electric 64 kWh",
@@ -1798,7 +2138,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "332 لتر",
        "fuel": "كهربائي",
-       "id": "hyundai-kona-electric-64-kwh"
+       "id": "hyundai-kona-electric-64-kwh",
+       "img": "cars-catalog/hyundai-kona-electric-64-kwh.jpg",
+       "imgFile": "Hyundai_Kona_N_Line_(SX2)_DSC_8250.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Hyundai_Kona_N_Line_%28SX2%29_DSC_8250.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -1827,7 +2171,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "255 لتر",
        "fuel": "بنزين",
-       "id": "kia-picanto-10"
+       "id": "kia-picanto-10",
+       "img": "cars-catalog/kia-picanto-10.jpg",
+       "imgFile": "2018_Kia_Picanto_3_Automatic_1.2_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_3_Automatic_1.2_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Rio 1.4",
@@ -1844,7 +2192,11 @@
        "screen": "شاشة 8 بوصة",
        "boot": "325 لتر",
        "fuel": "بنزين",
-       "id": "kia-rio-14"
+       "id": "kia-rio-14",
+       "img": "cars-catalog/kia-rio-14.jpg",
+       "imgFile": "2021_Kia_Rio_3_MHEV_facelift_1.0.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2021_Kia_Rio_3_MHEV_facelift_1.0.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1866,7 +2218,11 @@
        "screen": "شاشة منحنية 12.3 بوصة",
        "boot": "587 لتر",
        "fuel": "بنزين",
-       "id": "kia-sportage-16-t-gdi"
+       "id": "kia-sportage-16-t-gdi",
+       "img": "cars-catalog/kia-sportage-16-t-gdi.jpg",
+       "imgFile": "2025_Kia_Sportage_S_front_only.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_S_front_only.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Sorento 2.5",
@@ -1883,7 +2239,11 @@
        "screen": "شاشة 12.3 بوصة",
        "boot": "616 لتر",
        "fuel": "بنزين",
-       "id": "kia-sorento-25"
+       "id": "kia-sorento-25",
+       "img": "cars-catalog/kia-sorento-25.jpg",
+       "imgFile": "2024_Kia_Sorento_X-Line_SX_Prestige_(facelift),_front_12.20.24.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2024_Kia_Sorento_X-Line_SX_Prestige_%28facelift%29%2C_front_12.20.24.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "EV6 77 kWh",
@@ -1900,7 +2260,11 @@
        "screen": "شاشة منحنية 12.3 بوصة",
        "boot": "490 لتر",
        "fuel": "كهربائي",
-       "id": "kia-ev6-77-kwh"
+       "id": "kia-ev6-77-kwh",
+       "img": "cars-catalog/kia-ev6-77-kwh.jpg",
+       "imgFile": "2021_Kia_EV6_GT-Line_S.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2021_Kia_EV6_GT-Line_S.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1922,7 +2286,11 @@
        "screen": "شاشة 10.25 بوصة",
        "boot": "510 لتر",
        "fuel": "بنزين",
-       "id": "kia-k5-20"
+       "id": "kia-k5-20",
+       "img": "cars-catalog/kia-k5-20.jpg",
+       "imgFile": "2022_Kia_K5_GT-Line_in_Pacific_Blue,_Front_Left,_09-05-2022.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2022_Kia_K5_GT-Line_in_Pacific_Blue%2C_Front_Left%2C_09-05-2022.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
@@ -1951,7 +2319,11 @@
        "screen": "شاشة مركزية 15 بوصة",
        "boot": "425 لتر",
        "fuel": "كهربائي",
-       "id": "tesla-model-3-long-range"
+       "id": "tesla-model-3-long-range",
+       "img": "cars-catalog/tesla-model-3-long-range.jpg",
+       "imgFile": "Tesla_Model_3_(2023)_Autofrühling_Ulm_IMG_9282.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       },
       {
        "name": "Model S Plaid",
@@ -1968,7 +2340,11 @@
        "screen": "شاشة 17 بوصة + عدادات 12.3",
        "boot": "793 لتر",
        "fuel": "كهربائي",
-       "id": "tesla-model-s-plaid"
+       "id": "tesla-model-s-plaid",
+       "img": "cars-catalog/tesla-model-s-plaid.jpg",
+       "imgFile": "Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_%28Facelift_ab_04-2016%29_%28cropped%29.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     },
@@ -1990,7 +2366,11 @@
        "screen": "شاشة مركزية 15 بوصة",
        "boot": "854 لتر",
        "fuel": "كهربائي",
-       "id": "tesla-model-y-long-range"
+       "id": "tesla-model-y-long-range",
+       "img": "cars-catalog/tesla-model-y-long-range.jpg",
+       "imgFile": "Tesla_Model_Y_Premium_(Facelift)_–_f_05052026.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Premium_%28Facelift%29_%E2%80%93_f_05052026.jpg",
+       "imgLicense": "CC BY-SA 3.0 de"
       },
       {
        "name": "Model X",
@@ -2007,11 +2387,16 @@
        "screen": "شاشة 17 بوصة + عدادات 12.3",
        "boot": "745 لتر",
        "fuel": "كهربائي",
-       "id": "tesla-model-x"
+       "id": "tesla-model-x",
+       "img": "cars-catalog/tesla-model-x.jpg",
+       "imgFile": "2017_Tesla_Model_X_100D_Front.jpg",
+       "imgPage": "https://commons.wikimedia.org/wiki/File:2017_Tesla_Model_X_100D_Front.jpg",
+       "imgLicense": "CC BY-SA 4.0"
       }
      ]
     }
    ]
   }
- ]
+ ],
+ "imageNote": "الصور من ويكيميديا كومنز برخص حرة (CC). كل صورة عندها اسم الملف والرابط والرخصة فالتفاصيل ديال الموديل، واللائحة كاملة فالـREADME. الصورة توضيحية للموديل وماشي بالضرورة نفس النسخة والمعرض."
 }

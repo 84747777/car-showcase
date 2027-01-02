@@ -96,17 +96,40 @@
     return html;
   }
 
+  function photo(model) {
+    if (!model.img) {
+      return '<span class="cat-photo is-empty" aria-hidden="true"><span>بلا صورة</span></span>';
+    }
+    return '<span class="cat-photo">' +
+      '<img src="' + esc(model.img) + '" alt="' + esc(model.name) + '" loading="lazy" decoding="async" width="480" height="320">' +
+      "</span>";
+  }
+
+  function credit(model) {
+    if (!model.img) {
+      return '<p class="cat-credit">ما لقيناش صورة برخصة حرة لهاد الموديل، عوضناها ببلاصة أنيقة بلا صورة غالطة.</p>';
+    }
+    var license = model.imgLicense ? ' · ' + esc(model.imgLicense) : '';
+    return '<p class="cat-credit">الصورة: ' +
+      '<a href="' + esc(model.imgPage) + '" target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a>' +
+      license + '</p>';
+  }
+
   function card(model) {
     var quick = [model.power, model.accel, model.seats ? model.seats + " مقاعد" : ""]
       .filter(Boolean).join(" · ");
     return '<details class="cat-card">' +
       "<summary>" +
-        '<span class="cat-name">' + esc(model.name) + "</span>" +
-        '<span class="cat-years">' + esc(model.years) + "</span>" +
-        '<span class="cat-quick">' + esc(quick) + "</span>" +
+        photo(model) +
+        '<span class="cat-body">' +
+          '<span class="cat-name">' + esc(model.name) + "</span>" +
+          '<span class="cat-years">' + esc(model.years) + "</span>" +
+          '<span class="cat-quick">' + esc(quick) + "</span>" +
+        "</span>" +
         '<span class="cat-toggle" aria-hidden="true"></span>' +
       "</summary>" +
       '<dl class="cat-specs">' + specRows(model) + "</dl>" +
+      credit(model) +
     "</details>";
   }
 
@@ -154,6 +177,36 @@
     searchEl.value = "";
     renderChips(); render();
   });
+
+
+  /* ضوء خفيف كيتبع الفأرة فبطاقات الكتالوغ */
+  (function magicCards() {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var pending = false;
+    var lastCard = null;
+    var lastX = 0;
+    var lastY = 0;
+    function move(event) {
+      if (event.pointerType === "touch") return;
+      var node = event.target;
+      var card = node && node.closest ? node.closest(".cat-card") : null;
+      if (!card) return;
+      lastCard = card;
+      lastX = event.clientX;
+      lastY = event.clientY;
+      if (pending) return;
+      pending = true;
+      window.requestAnimationFrame(function () {
+        pending = false;
+        if (!lastCard) return;
+        var box = lastCard.getBoundingClientRect();
+        lastCard.style.setProperty("--mx", (lastX - box.left) + "px");
+        lastCard.style.setProperty("--my", (lastY - box.top) + "px");
+      });
+    }
+    document.addEventListener("pointermove", move, { passive: true });
+    document.addEventListener("mousemove", move, { passive: true });
+  })();
 
   fetch(DATA_URL)
     .then(function (res) {

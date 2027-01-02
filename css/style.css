@@ -1426,3 +1426,193 @@ body.has-compare {
   .cat-brand-count { margin-inline-start: 0; }
   .cat-spec { grid-template-columns: 46% 1fr; }
 }
+
+/* ===== تأثيرات مستوحاة من Magic UI، بـCSS خالص (بلا React وبلا build) =====
+   Aurora خلفية الهيرو + نص متحرك فالعناوين + ضوء كيتبع الفأرة فبطاقات الكتالوغ. */
+
+.hero, .cat-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+/* الأورورا: طبقة وحدة بتدرجات متحركة، مقنّعة باش تذوب من الحواف */
+.aurora {
+  position: absolute;
+  inset: -30% -10% -35%;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    repeating-linear-gradient(
+      100deg,
+      rgba(240, 180, 41, 0.5) 10%,
+      rgba(45, 212, 191, 0.3) 15%,
+      rgba(255, 214, 102, 0.45) 20%,
+      rgba(225, 29, 46, 0.3) 25%,
+      rgba(240, 180, 41, 0.45) 30%
+    ),
+    radial-gradient(ellipse at 60% 0%, rgba(240, 180, 41, 0.28) 8%, transparent 60%);
+  background-size: 300% 200%, 200% 100%;
+  background-position: 50% 50%, 50% 0%;
+  filter: blur(26px) saturate(115%);
+  opacity: 0.42;
+  animation: aurora-drift 60s linear infinite;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 30%, transparent 78%);
+  mask-image: radial-gradient(ellipse at 50% 0%, #000 30%, transparent 78%);
+}
+
+@keyframes aurora-drift {
+  from { background-position: 50% 50%, 50% 0%; }
+  to   { background-position: 350% 50%, 350% 0%; }
+}
+
+/* النص المتحرك: لمعة كتعدي على العنوان */
+.text-shine {
+  background-image: linear-gradient(
+    100deg,
+    var(--text) 18%,
+    var(--accent) 38%,
+    #fff6dd 50%,
+    var(--accent) 62%,
+    var(--text) 82%
+  );
+  background-size: 220% 100%;
+  background-position: 130% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: text-shine 7s linear infinite;
+}
+
+@keyframes text-shine {
+  from { background-position: 130% 0; }
+  to   { background-position: -130% 0; }
+}
+
+/* ضوء خفيف فبطاقات الكتالوغ كيتبع الفأرة (غير فالديڤايس اللي عندها فأرة) */
+@media (hover: hover) and (pointer: fine) {
+  .cat-card {
+    position: relative;
+    transition: border-color 0.25s ease, background-color 0.25s ease;
+  }
+  .cat-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(
+      240px circle at var(--mx, 50%) var(--my, 0%),
+      rgba(240, 180, 41, 0.16),
+      rgba(240, 180, 41, 0.04) 45%,
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+  .cat-card:hover {
+    border-color: rgba(240, 180, 41, 0.45);
+  }
+  .cat-card:hover::after {
+    opacity: 1;
+  }
+  .cat-card[open]::after {
+    opacity: 0.55;
+  }
+}
+
+/* تيليفونات: بلور أخف، بلا حركة فالأورورا، ولمعة وحدة على النص */
+@media (max-width: 700px) {
+  .aurora {
+    inset: -35% -10% -12%;
+    filter: blur(18px) saturate(110%);
+    opacity: 0.34;
+    animation: none;
+  }
+  .text-shine {
+    animation-duration: 9s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora {
+    animation: none;
+  }
+  .text-shine {
+    animation: none;
+    background-position: 50% 0;
+  }
+  .cat-card,
+  .cat-card::after {
+    transition: none;
+  }
+}
+
+/* ===== صور الكتالوغ + صقل الشكل ===== */
+.cat-card summary {
+  grid-template-columns: 104px 1fr auto;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 12px;
+}
+.cat-photo {
+  grid-row: 1 / span 3;
+  grid-column: 1;
+  width: 104px;
+  height: 70px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1b2430, #0f151d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.cat-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.cat-card:hover .cat-photo img { transform: scale(1.06); }
+.cat-photo.is-empty span {
+  font-size: 0.68rem;
+  color: var(--muted);
+  opacity: 0.75;
+}
+.cat-body { grid-column: 2; display: block; }
+.cat-name { display: block; font-weight: 700; font-size: 1.02rem; }
+.cat-years { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+.cat-quick { display: block; font-size: 0.84rem; color: #cfd7e3; margin-top: 4px; }
+.cat-toggle { grid-column: 3; grid-row: 1 / span 3; align-self: center; }
+.cat-credit {
+  margin: 0;
+  padding: 0 14px 12px;
+  font-size: 0.74rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.cat-credit a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.cat-credit a:hover { color: var(--accent); }
+
+/* صقل: ظلال ناعمة ورفعة خفيفة عند المرور */
+.cat-card {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+@media (hover: hover) and (pointer: fine) {
+  .cat-card:hover {
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+    transform: translateY(-2px);
+  }
+  .cat-card { transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease; }
+}
+
+@media (max-width: 620px) {
+  .cat-card summary { grid-template-columns: 88px 1fr auto; }
+  .cat-photo { width: 88px; height: 62px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-card, .cat-card:hover, .cat-photo img, .cat-card:hover .cat-photo img { transform: none; transition: none; }
+}
